@@ -1,0 +1,5041 @@
+{
+ "colecoes": [
+  {
+   "id": "brasileirao_serie_a",
+   "nome": "Brasileirão Série A",
+   "total": 20,
+   "itens": [
+    {
+     "id": "brasileirao_serie_a/athletico-pr",
+     "nome": "Athletico-PR",
+     "colecao": "brasileirao_serie_a",
+     "arquivo": "brasileirao_serie_a/athletico-pr.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "brasileirao_serie_a/atletico-mg",
+     "nome": "Atlético-MG",
+     "colecao": "brasileirao_serie_a",
+     "arquivo": "brasileirao_serie_a/atletico-mg.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "brasileirao_serie_a/bahia",
+     "nome": "Bahia",
+     "colecao": "brasileirao_serie_a",
+     "arquivo": "brasileirao_serie_a/bahia.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "brasileirao_serie_a/botafogo",
+     "nome": "Botafogo",
+     "colecao": "brasileirao_serie_a",
+     "arquivo": "brasileirao_serie_a/botafogo.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "brasileirao_serie_a/chapecoense",
+     "nome": "Chapecoense",
+     "colecao": "brasileirao_serie_a",
+     "arquivo": "brasileirao_serie_a/chapecoense.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "brasileirao_serie_a/corinthians",
+     "nome": "Corinthians",
+     "colecao": "brasileirao_serie_a",
+     "arquivo": "brasileirao_serie_a/corinthians.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "brasileirao_serie_a/coritiba",
+     "nome": "Coritiba",
+     "colecao": "brasileirao_serie_a",
+     "arquivo": "brasileirao_serie_a/coritiba.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "brasileirao_serie_a/cruzeiro",
+     "nome": "Cruzeiro",
+     "colecao": "brasileirao_serie_a",
+     "arquivo": "brasileirao_serie_a/cruzeiro.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "brasileirao_serie_a/flamengo",
+     "nome": "Flamengo",
+     "colecao": "brasileirao_serie_a",
+     "arquivo": "brasileirao_serie_a/flamengo.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "brasileirao_serie_a/fluminense",
+     "nome": "Fluminense",
+     "colecao": "brasileirao_serie_a",
+     "arquivo": "brasileirao_serie_a/fluminense.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "brasileirao_serie_a/gremio",
+     "nome": "Grêmio",
+     "colecao": "brasileirao_serie_a",
+     "arquivo": "brasileirao_serie_a/gremio.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "brasileirao_serie_a/internacional",
+     "nome": "Internacional",
+     "colecao": "brasileirao_serie_a",
+     "arquivo": "brasileirao_serie_a/internacional.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "brasileirao_serie_a/mirassol",
+     "nome": "Mirassol",
+     "colecao": "brasileirao_serie_a",
+     "arquivo": "brasileirao_serie_a/mirassol.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "brasileirao_serie_a/palmeiras",
+     "nome": "Palmeiras",
+     "colecao": "brasileirao_serie_a",
+     "arquivo": "brasileirao_serie_a/palmeiras.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "brasileirao_serie_a/red-bull-bragantino",
+     "nome": "Red Bull Bragantino",
+     "colecao": "brasileirao_serie_a",
+     "arquivo": "brasileirao_serie_a/red-bull-bragantino.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "brasileirao_serie_a/remo",
+     "nome": "Remo",
+     "colecao": "brasileirao_serie_a",
+     "arquivo": "brasileirao_serie_a/remo.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "brasileirao_serie_a/santos",
+     "nome": "Santos",
+     "colecao": "brasileirao_serie_a",
+     "arquivo": "brasileirao_serie_a/santos.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "brasileirao_serie_a/sao-paulo",
+     "nome": "São Paulo",
+     "colecao": "brasileirao_serie_a",
+     "arquivo": "brasileirao_serie_a/sao-paulo.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "brasileirao_serie_a/vasco-da-gama",
+     "nome": "Vasco da Gama",
+     "colecao": "brasileirao_serie_a",
+     "arquivo": "brasileirao_serie_a/vasco-da-gama.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "brasileirao_serie_a/vitoria",
+     "nome": "Vitória",
+     "colecao": "brasileirao_serie_a",
+     "arquivo": "brasileirao_serie_a/vitoria.png",
+     "largura": 500,
+     "altura": 500
+    }
+   ]
+  },
+  {
+   "id": "brasileirao_serie_b",
+   "nome": "Brasileirão Série B",
+   "total": 20,
+   "itens": [
+    {
+     "id": "brasileirao_serie_b/america-mineiro",
+     "nome": "América Mineiro",
+     "colecao": "brasileirao_serie_b",
+     "arquivo": "brasileirao_serie_b/america-mineiro.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "brasileirao_serie_b/athletic",
+     "nome": "Athletic",
+     "colecao": "brasileirao_serie_b",
+     "arquivo": "brasileirao_serie_b/athletic.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "brasileirao_serie_b/atletico-goianiense",
+     "nome": "Atlético Goianiense",
+     "colecao": "brasileirao_serie_b",
+     "arquivo": "brasileirao_serie_b/atletico-goianiense.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "brasileirao_serie_b/avai",
+     "nome": "Avaí",
+     "colecao": "brasileirao_serie_b",
+     "arquivo": "brasileirao_serie_b/avai.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "brasileirao_serie_b/botafogo-sp",
+     "nome": "Botafogo-SP",
+     "colecao": "brasileirao_serie_b",
+     "arquivo": "brasileirao_serie_b/botafogo-sp.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "brasileirao_serie_b/ceara",
+     "nome": "Ceará",
+     "colecao": "brasileirao_serie_b",
+     "arquivo": "brasileirao_serie_b/ceara.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "brasileirao_serie_b/crb",
+     "nome": "CRB",
+     "colecao": "brasileirao_serie_b",
+     "arquivo": "brasileirao_serie_b/crb.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "brasileirao_serie_b/criciuma",
+     "nome": "Criciúma",
+     "colecao": "brasileirao_serie_b",
+     "arquivo": "brasileirao_serie_b/criciuma.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "brasileirao_serie_b/cuiaba",
+     "nome": "Cuiabá",
+     "colecao": "brasileirao_serie_b",
+     "arquivo": "brasileirao_serie_b/cuiaba.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "brasileirao_serie_b/fortaleza",
+     "nome": "Fortaleza",
+     "colecao": "brasileirao_serie_b",
+     "arquivo": "brasileirao_serie_b/fortaleza.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "brasileirao_serie_b/goias",
+     "nome": "Goiás",
+     "colecao": "brasileirao_serie_b",
+     "arquivo": "brasileirao_serie_b/goias.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "brasileirao_serie_b/juventude",
+     "nome": "Juventude",
+     "colecao": "brasileirao_serie_b",
+     "arquivo": "brasileirao_serie_b/juventude.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "brasileirao_serie_b/londrina",
+     "nome": "Londrina",
+     "colecao": "brasileirao_serie_b",
+     "arquivo": "brasileirao_serie_b/londrina.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "brasileirao_serie_b/novorizontino",
+     "nome": "Novorizontino",
+     "colecao": "brasileirao_serie_b",
+     "arquivo": "brasileirao_serie_b/novorizontino.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "brasileirao_serie_b/nautico",
+     "nome": "Náutico",
+     "colecao": "brasileirao_serie_b",
+     "arquivo": "brasileirao_serie_b/nautico.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "brasileirao_serie_b/operario-pr",
+     "nome": "Operário PR",
+     "colecao": "brasileirao_serie_b",
+     "arquivo": "brasileirao_serie_b/operario-pr.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "brasileirao_serie_b/ponte-preta",
+     "nome": "Ponte Preta",
+     "colecao": "brasileirao_serie_b",
+     "arquivo": "brasileirao_serie_b/ponte-preta.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "brasileirao_serie_b/sport",
+     "nome": "Sport",
+     "colecao": "brasileirao_serie_b",
+     "arquivo": "brasileirao_serie_b/sport.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "brasileirao_serie_b/sao-bernardo",
+     "nome": "São Bernardo",
+     "colecao": "brasileirao_serie_b",
+     "arquivo": "brasileirao_serie_b/sao-bernardo.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "brasileirao_serie_b/vila-nova",
+     "nome": "Vila Nova",
+     "colecao": "brasileirao_serie_b",
+     "arquivo": "brasileirao_serie_b/vila-nova.png",
+     "largura": 500,
+     "altura": 500
+    }
+   ]
+  },
+  {
+   "id": "nba",
+   "nome": "NBA",
+   "total": 30,
+   "itens": [
+    {
+     "id": "nba/atlanta-hawks",
+     "nome": "Atlanta Hawks",
+     "colecao": "nba",
+     "arquivo": "nba/atlanta-hawks.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "nba/boston-celtics",
+     "nome": "Boston Celtics",
+     "colecao": "nba",
+     "arquivo": "nba/boston-celtics.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "nba/brooklyn-nets",
+     "nome": "Brooklyn Nets",
+     "colecao": "nba",
+     "arquivo": "nba/brooklyn-nets.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "nba/charlotte-hornets",
+     "nome": "Charlotte Hornets",
+     "colecao": "nba",
+     "arquivo": "nba/charlotte-hornets.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "nba/chicago-bulls",
+     "nome": "Chicago Bulls",
+     "colecao": "nba",
+     "arquivo": "nba/chicago-bulls.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "nba/cleveland-cavaliers",
+     "nome": "Cleveland Cavaliers",
+     "colecao": "nba",
+     "arquivo": "nba/cleveland-cavaliers.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "nba/dallas-mavericks",
+     "nome": "Dallas Mavericks",
+     "colecao": "nba",
+     "arquivo": "nba/dallas-mavericks.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "nba/denver-nuggets",
+     "nome": "Denver Nuggets",
+     "colecao": "nba",
+     "arquivo": "nba/denver-nuggets.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "nba/detroit-pistons",
+     "nome": "Detroit Pistons",
+     "colecao": "nba",
+     "arquivo": "nba/detroit-pistons.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "nba/golden-state-warriors",
+     "nome": "Golden State Warriors",
+     "colecao": "nba",
+     "arquivo": "nba/golden-state-warriors.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "nba/houston-rockets",
+     "nome": "Houston Rockets",
+     "colecao": "nba",
+     "arquivo": "nba/houston-rockets.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "nba/indiana-pacers",
+     "nome": "Indiana Pacers",
+     "colecao": "nba",
+     "arquivo": "nba/indiana-pacers.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "nba/la-clippers",
+     "nome": "LA Clippers",
+     "colecao": "nba",
+     "arquivo": "nba/la-clippers.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "nba/los-angeles-lakers",
+     "nome": "Los Angeles Lakers",
+     "colecao": "nba",
+     "arquivo": "nba/los-angeles-lakers.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "nba/memphis-grizzlies",
+     "nome": "Memphis Grizzlies",
+     "colecao": "nba",
+     "arquivo": "nba/memphis-grizzlies.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "nba/miami-heat",
+     "nome": "Miami Heat",
+     "colecao": "nba",
+     "arquivo": "nba/miami-heat.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "nba/milwaukee-bucks",
+     "nome": "Milwaukee Bucks",
+     "colecao": "nba",
+     "arquivo": "nba/milwaukee-bucks.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "nba/minnesota-timberwolves",
+     "nome": "Minnesota Timberwolves",
+     "colecao": "nba",
+     "arquivo": "nba/minnesota-timberwolves.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "nba/new-orleans-pelicans",
+     "nome": "New Orleans Pelicans",
+     "colecao": "nba",
+     "arquivo": "nba/new-orleans-pelicans.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "nba/new-york-knicks",
+     "nome": "New York Knicks",
+     "colecao": "nba",
+     "arquivo": "nba/new-york-knicks.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "nba/oklahoma-city-thunder",
+     "nome": "Oklahoma City Thunder",
+     "colecao": "nba",
+     "arquivo": "nba/oklahoma-city-thunder.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "nba/orlando-magic",
+     "nome": "Orlando Magic",
+     "colecao": "nba",
+     "arquivo": "nba/orlando-magic.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "nba/philadelphia-76ers",
+     "nome": "Philadelphia 76ers",
+     "colecao": "nba",
+     "arquivo": "nba/philadelphia-76ers.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "nba/phoenix-suns",
+     "nome": "Phoenix Suns",
+     "colecao": "nba",
+     "arquivo": "nba/phoenix-suns.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "nba/portland-trail-blazers",
+     "nome": "Portland Trail Blazers",
+     "colecao": "nba",
+     "arquivo": "nba/portland-trail-blazers.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "nba/sacramento-kings",
+     "nome": "Sacramento Kings",
+     "colecao": "nba",
+     "arquivo": "nba/sacramento-kings.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "nba/san-antonio-spurs",
+     "nome": "San Antonio Spurs",
+     "colecao": "nba",
+     "arquivo": "nba/san-antonio-spurs.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "nba/toronto-raptors",
+     "nome": "Toronto Raptors",
+     "colecao": "nba",
+     "arquivo": "nba/toronto-raptors.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "nba/utah-jazz",
+     "nome": "Utah Jazz",
+     "colecao": "nba",
+     "arquivo": "nba/utah-jazz.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "nba/washington-wizards",
+     "nome": "Washington Wizards",
+     "colecao": "nba",
+     "arquivo": "nba/washington-wizards.png",
+     "largura": 500,
+     "altura": 500
+    }
+   ]
+  },
+  {
+   "id": "nfl",
+   "nome": "NFL",
+   "total": 32,
+   "itens": [
+    {
+     "id": "nfl/arizona-cardinals",
+     "nome": "Arizona Cardinals",
+     "colecao": "nfl",
+     "arquivo": "nfl/arizona-cardinals.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "nfl/atlanta-falcons",
+     "nome": "Atlanta Falcons",
+     "colecao": "nfl",
+     "arquivo": "nfl/atlanta-falcons.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "nfl/baltimore-ravens",
+     "nome": "Baltimore Ravens",
+     "colecao": "nfl",
+     "arquivo": "nfl/baltimore-ravens.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "nfl/buffalo-bills",
+     "nome": "Buffalo Bills",
+     "colecao": "nfl",
+     "arquivo": "nfl/buffalo-bills.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "nfl/carolina-panthers",
+     "nome": "Carolina Panthers",
+     "colecao": "nfl",
+     "arquivo": "nfl/carolina-panthers.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "nfl/chicago-bears",
+     "nome": "Chicago Bears",
+     "colecao": "nfl",
+     "arquivo": "nfl/chicago-bears.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "nfl/cincinnati-bengals",
+     "nome": "Cincinnati Bengals",
+     "colecao": "nfl",
+     "arquivo": "nfl/cincinnati-bengals.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "nfl/cleveland-browns",
+     "nome": "Cleveland Browns",
+     "colecao": "nfl",
+     "arquivo": "nfl/cleveland-browns.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "nfl/dallas-cowboys",
+     "nome": "Dallas Cowboys",
+     "colecao": "nfl",
+     "arquivo": "nfl/dallas-cowboys.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "nfl/denver-broncos",
+     "nome": "Denver Broncos",
+     "colecao": "nfl",
+     "arquivo": "nfl/denver-broncos.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "nfl/detroit-lions",
+     "nome": "Detroit Lions",
+     "colecao": "nfl",
+     "arquivo": "nfl/detroit-lions.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "nfl/green-bay-packers",
+     "nome": "Green Bay Packers",
+     "colecao": "nfl",
+     "arquivo": "nfl/green-bay-packers.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "nfl/houston-texans",
+     "nome": "Houston Texans",
+     "colecao": "nfl",
+     "arquivo": "nfl/houston-texans.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "nfl/indianapolis-colts",
+     "nome": "Indianapolis Colts",
+     "colecao": "nfl",
+     "arquivo": "nfl/indianapolis-colts.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "nfl/jacksonville-jaguars",
+     "nome": "Jacksonville Jaguars",
+     "colecao": "nfl",
+     "arquivo": "nfl/jacksonville-jaguars.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "nfl/kansas-city-chiefs",
+     "nome": "Kansas City Chiefs",
+     "colecao": "nfl",
+     "arquivo": "nfl/kansas-city-chiefs.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "nfl/las-vegas-raiders",
+     "nome": "Las Vegas Raiders",
+     "colecao": "nfl",
+     "arquivo": "nfl/las-vegas-raiders.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "nfl/los-angeles-chargers",
+     "nome": "Los Angeles Chargers",
+     "colecao": "nfl",
+     "arquivo": "nfl/los-angeles-chargers.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "nfl/los-angeles-rams",
+     "nome": "Los Angeles Rams",
+     "colecao": "nfl",
+     "arquivo": "nfl/los-angeles-rams.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "nfl/miami-dolphins",
+     "nome": "Miami Dolphins",
+     "colecao": "nfl",
+     "arquivo": "nfl/miami-dolphins.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "nfl/minnesota-vikings",
+     "nome": "Minnesota Vikings",
+     "colecao": "nfl",
+     "arquivo": "nfl/minnesota-vikings.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "nfl/new-england-patriots",
+     "nome": "New England Patriots",
+     "colecao": "nfl",
+     "arquivo": "nfl/new-england-patriots.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "nfl/new-orleans-saints",
+     "nome": "New Orleans Saints",
+     "colecao": "nfl",
+     "arquivo": "nfl/new-orleans-saints.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "nfl/new-york-giants",
+     "nome": "New York Giants",
+     "colecao": "nfl",
+     "arquivo": "nfl/new-york-giants.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "nfl/new-york-jets",
+     "nome": "New York Jets",
+     "colecao": "nfl",
+     "arquivo": "nfl/new-york-jets.png",
+     "largura": 4096,
+     "altura": 4096
+    },
+    {
+     "id": "nfl/philadelphia-eagles",
+     "nome": "Philadelphia Eagles",
+     "colecao": "nfl",
+     "arquivo": "nfl/philadelphia-eagles.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "nfl/pittsburgh-steelers",
+     "nome": "Pittsburgh Steelers",
+     "colecao": "nfl",
+     "arquivo": "nfl/pittsburgh-steelers.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "nfl/san-francisco-49ers",
+     "nome": "San Francisco 49ers",
+     "colecao": "nfl",
+     "arquivo": "nfl/san-francisco-49ers.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "nfl/seattle-seahawks",
+     "nome": "Seattle Seahawks",
+     "colecao": "nfl",
+     "arquivo": "nfl/seattle-seahawks.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "nfl/tampa-bay-buccaneers",
+     "nome": "Tampa Bay Buccaneers",
+     "colecao": "nfl",
+     "arquivo": "nfl/tampa-bay-buccaneers.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "nfl/tennessee-titans",
+     "nome": "Tennessee Titans",
+     "colecao": "nfl",
+     "arquivo": "nfl/tennessee-titans.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "nfl/washington-commanders",
+     "nome": "Washington Commanders",
+     "colecao": "nfl",
+     "arquivo": "nfl/washington-commanders.png",
+     "largura": 500,
+     "altura": 500
+    }
+   ]
+  },
+  {
+   "id": "nhl",
+   "nome": "NHL",
+   "total": 32,
+   "itens": [
+    {
+     "id": "nhl/anaheim-ducks",
+     "nome": "Anaheim Ducks",
+     "colecao": "nhl",
+     "arquivo": "nhl/anaheim-ducks.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "nhl/boston-bruins",
+     "nome": "Boston Bruins",
+     "colecao": "nhl",
+     "arquivo": "nhl/boston-bruins.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "nhl/buffalo-sabres",
+     "nome": "Buffalo Sabres",
+     "colecao": "nhl",
+     "arquivo": "nhl/buffalo-sabres.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "nhl/calgary-flames",
+     "nome": "Calgary Flames",
+     "colecao": "nhl",
+     "arquivo": "nhl/calgary-flames.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "nhl/carolina-hurricanes",
+     "nome": "Carolina Hurricanes",
+     "colecao": "nhl",
+     "arquivo": "nhl/carolina-hurricanes.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "nhl/chicago-blackhawks",
+     "nome": "Chicago Blackhawks",
+     "colecao": "nhl",
+     "arquivo": "nhl/chicago-blackhawks.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "nhl/colorado-avalanche",
+     "nome": "Colorado Avalanche",
+     "colecao": "nhl",
+     "arquivo": "nhl/colorado-avalanche.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "nhl/columbus-blue-jackets",
+     "nome": "Columbus Blue Jackets",
+     "colecao": "nhl",
+     "arquivo": "nhl/columbus-blue-jackets.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "nhl/dallas-stars",
+     "nome": "Dallas Stars",
+     "colecao": "nhl",
+     "arquivo": "nhl/dallas-stars.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "nhl/detroit-red-wings",
+     "nome": "Detroit Red Wings",
+     "colecao": "nhl",
+     "arquivo": "nhl/detroit-red-wings.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "nhl/edmonton-oilers",
+     "nome": "Edmonton Oilers",
+     "colecao": "nhl",
+     "arquivo": "nhl/edmonton-oilers.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "nhl/florida-panthers",
+     "nome": "Florida Panthers",
+     "colecao": "nhl",
+     "arquivo": "nhl/florida-panthers.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "nhl/los-angeles-kings",
+     "nome": "Los Angeles Kings",
+     "colecao": "nhl",
+     "arquivo": "nhl/los-angeles-kings.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "nhl/minnesota-wild",
+     "nome": "Minnesota Wild",
+     "colecao": "nhl",
+     "arquivo": "nhl/minnesota-wild.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "nhl/montreal-canadiens",
+     "nome": "Montreal Canadiens",
+     "colecao": "nhl",
+     "arquivo": "nhl/montreal-canadiens.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "nhl/nashville-predators",
+     "nome": "Nashville Predators",
+     "colecao": "nhl",
+     "arquivo": "nhl/nashville-predators.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "nhl/new-jersey-devils",
+     "nome": "New Jersey Devils",
+     "colecao": "nhl",
+     "arquivo": "nhl/new-jersey-devils.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "nhl/new-york-islanders",
+     "nome": "New York Islanders",
+     "colecao": "nhl",
+     "arquivo": "nhl/new-york-islanders.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "nhl/new-york-rangers",
+     "nome": "New York Rangers",
+     "colecao": "nhl",
+     "arquivo": "nhl/new-york-rangers.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "nhl/ottawa-senators",
+     "nome": "Ottawa Senators",
+     "colecao": "nhl",
+     "arquivo": "nhl/ottawa-senators.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "nhl/philadelphia-flyers",
+     "nome": "Philadelphia Flyers",
+     "colecao": "nhl",
+     "arquivo": "nhl/philadelphia-flyers.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "nhl/pittsburgh-penguins",
+     "nome": "Pittsburgh Penguins",
+     "colecao": "nhl",
+     "arquivo": "nhl/pittsburgh-penguins.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "nhl/san-jose-sharks",
+     "nome": "San Jose Sharks",
+     "colecao": "nhl",
+     "arquivo": "nhl/san-jose-sharks.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "nhl/seattle-kraken",
+     "nome": "Seattle Kraken",
+     "colecao": "nhl",
+     "arquivo": "nhl/seattle-kraken.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "nhl/st-louis-blues",
+     "nome": "St. Louis Blues",
+     "colecao": "nhl",
+     "arquivo": "nhl/st-louis-blues.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "nhl/tampa-bay-lightning",
+     "nome": "Tampa Bay Lightning",
+     "colecao": "nhl",
+     "arquivo": "nhl/tampa-bay-lightning.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "nhl/toronto-maple-leafs",
+     "nome": "Toronto Maple Leafs",
+     "colecao": "nhl",
+     "arquivo": "nhl/toronto-maple-leafs.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "nhl/utah-mammoth",
+     "nome": "Utah Mammoth",
+     "colecao": "nhl",
+     "arquivo": "nhl/utah-mammoth.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "nhl/vancouver-canucks",
+     "nome": "Vancouver Canucks",
+     "colecao": "nhl",
+     "arquivo": "nhl/vancouver-canucks.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "nhl/vegas-golden-knights",
+     "nome": "Vegas Golden Knights",
+     "colecao": "nhl",
+     "arquivo": "nhl/vegas-golden-knights.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "nhl/washington-capitals",
+     "nome": "Washington Capitals",
+     "colecao": "nhl",
+     "arquivo": "nhl/washington-capitals.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "nhl/winnipeg-jets",
+     "nome": "Winnipeg Jets",
+     "colecao": "nhl",
+     "arquivo": "nhl/winnipeg-jets.png",
+     "largura": 500,
+     "altura": 500
+    }
+   ]
+  },
+  {
+   "id": "mlb",
+   "nome": "MLB",
+   "total": 30,
+   "itens": [
+    {
+     "id": "mlb/arizona-diamondbacks",
+     "nome": "Arizona Diamondbacks",
+     "colecao": "mlb",
+     "arquivo": "mlb/arizona-diamondbacks.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "mlb/athletics",
+     "nome": "Athletics",
+     "colecao": "mlb",
+     "arquivo": "mlb/athletics.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "mlb/atlanta-braves",
+     "nome": "Atlanta Braves",
+     "colecao": "mlb",
+     "arquivo": "mlb/atlanta-braves.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "mlb/baltimore-orioles",
+     "nome": "Baltimore Orioles",
+     "colecao": "mlb",
+     "arquivo": "mlb/baltimore-orioles.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "mlb/boston-red-sox",
+     "nome": "Boston Red Sox",
+     "colecao": "mlb",
+     "arquivo": "mlb/boston-red-sox.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "mlb/chicago-cubs",
+     "nome": "Chicago Cubs",
+     "colecao": "mlb",
+     "arquivo": "mlb/chicago-cubs.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "mlb/chicago-white-sox",
+     "nome": "Chicago White Sox",
+     "colecao": "mlb",
+     "arquivo": "mlb/chicago-white-sox.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "mlb/cincinnati-reds",
+     "nome": "Cincinnati Reds",
+     "colecao": "mlb",
+     "arquivo": "mlb/cincinnati-reds.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "mlb/cleveland-guardians",
+     "nome": "Cleveland Guardians",
+     "colecao": "mlb",
+     "arquivo": "mlb/cleveland-guardians.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "mlb/colorado-rockies",
+     "nome": "Colorado Rockies",
+     "colecao": "mlb",
+     "arquivo": "mlb/colorado-rockies.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "mlb/detroit-tigers",
+     "nome": "Detroit Tigers",
+     "colecao": "mlb",
+     "arquivo": "mlb/detroit-tigers.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "mlb/houston-astros",
+     "nome": "Houston Astros",
+     "colecao": "mlb",
+     "arquivo": "mlb/houston-astros.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "mlb/kansas-city-royals",
+     "nome": "Kansas City Royals",
+     "colecao": "mlb",
+     "arquivo": "mlb/kansas-city-royals.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "mlb/los-angeles-angels",
+     "nome": "Los Angeles Angels",
+     "colecao": "mlb",
+     "arquivo": "mlb/los-angeles-angels.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "mlb/los-angeles-dodgers",
+     "nome": "Los Angeles Dodgers",
+     "colecao": "mlb",
+     "arquivo": "mlb/los-angeles-dodgers.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "mlb/miami-marlins",
+     "nome": "Miami Marlins",
+     "colecao": "mlb",
+     "arquivo": "mlb/miami-marlins.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "mlb/milwaukee-brewers",
+     "nome": "Milwaukee Brewers",
+     "colecao": "mlb",
+     "arquivo": "mlb/milwaukee-brewers.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "mlb/minnesota-twins",
+     "nome": "Minnesota Twins",
+     "colecao": "mlb",
+     "arquivo": "mlb/minnesota-twins.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "mlb/new-york-mets",
+     "nome": "New York Mets",
+     "colecao": "mlb",
+     "arquivo": "mlb/new-york-mets.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "mlb/new-york-yankees",
+     "nome": "New York Yankees",
+     "colecao": "mlb",
+     "arquivo": "mlb/new-york-yankees.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "mlb/philadelphia-phillies",
+     "nome": "Philadelphia Phillies",
+     "colecao": "mlb",
+     "arquivo": "mlb/philadelphia-phillies.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "mlb/pittsburgh-pirates",
+     "nome": "Pittsburgh Pirates",
+     "colecao": "mlb",
+     "arquivo": "mlb/pittsburgh-pirates.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "mlb/san-diego-padres",
+     "nome": "San Diego Padres",
+     "colecao": "mlb",
+     "arquivo": "mlb/san-diego-padres.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "mlb/san-francisco-giants",
+     "nome": "San Francisco Giants",
+     "colecao": "mlb",
+     "arquivo": "mlb/san-francisco-giants.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "mlb/seattle-mariners",
+     "nome": "Seattle Mariners",
+     "colecao": "mlb",
+     "arquivo": "mlb/seattle-mariners.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "mlb/st-louis-cardinals",
+     "nome": "St. Louis Cardinals",
+     "colecao": "mlb",
+     "arquivo": "mlb/st-louis-cardinals.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "mlb/tampa-bay-rays",
+     "nome": "Tampa Bay Rays",
+     "colecao": "mlb",
+     "arquivo": "mlb/tampa-bay-rays.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "mlb/texas-rangers",
+     "nome": "Texas Rangers",
+     "colecao": "mlb",
+     "arquivo": "mlb/texas-rangers.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "mlb/toronto-blue-jays",
+     "nome": "Toronto Blue Jays",
+     "colecao": "mlb",
+     "arquivo": "mlb/toronto-blue-jays.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "mlb/washington-nationals",
+     "nome": "Washington Nationals",
+     "colecao": "mlb",
+     "arquivo": "mlb/washington-nationals.png",
+     "largura": 500,
+     "altura": 500
+    }
+   ]
+  },
+  {
+   "id": "americas_mls",
+   "nome": "MLS (EUA)",
+   "total": 30,
+   "itens": [
+    {
+     "id": "americas_mls/atlanta-united-fc",
+     "nome": "Atlanta United FC",
+     "colecao": "americas_mls",
+     "arquivo": "americas_mls/atlanta-united-fc.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_mls/austin-fc",
+     "nome": "Austin FC",
+     "colecao": "americas_mls",
+     "arquivo": "americas_mls/austin-fc.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_mls/cf-montreal",
+     "nome": "CF Montréal",
+     "colecao": "americas_mls",
+     "arquivo": "americas_mls/cf-montreal.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_mls/charlotte-fc",
+     "nome": "Charlotte FC",
+     "colecao": "americas_mls",
+     "arquivo": "americas_mls/charlotte-fc.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_mls/chicago-fire-fc",
+     "nome": "Chicago Fire FC",
+     "colecao": "americas_mls",
+     "arquivo": "americas_mls/chicago-fire-fc.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_mls/colorado-rapids",
+     "nome": "Colorado Rapids",
+     "colecao": "americas_mls",
+     "arquivo": "americas_mls/colorado-rapids.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_mls/columbus-crew",
+     "nome": "Columbus Crew",
+     "colecao": "americas_mls",
+     "arquivo": "americas_mls/columbus-crew.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_mls/d-c-united",
+     "nome": "D.C. United",
+     "colecao": "americas_mls",
+     "arquivo": "americas_mls/d-c-united.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_mls/fc-cincinnati",
+     "nome": "FC Cincinnati",
+     "colecao": "americas_mls",
+     "arquivo": "americas_mls/fc-cincinnati.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_mls/fc-dallas",
+     "nome": "FC Dallas",
+     "colecao": "americas_mls",
+     "arquivo": "americas_mls/fc-dallas.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_mls/houston-dynamo-fc",
+     "nome": "Houston Dynamo FC",
+     "colecao": "americas_mls",
+     "arquivo": "americas_mls/houston-dynamo-fc.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_mls/inter-miami-cf",
+     "nome": "Inter Miami CF",
+     "colecao": "americas_mls",
+     "arquivo": "americas_mls/inter-miami-cf.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_mls/la-galaxy",
+     "nome": "LA Galaxy",
+     "colecao": "americas_mls",
+     "arquivo": "americas_mls/la-galaxy.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_mls/lafc",
+     "nome": "LAFC",
+     "colecao": "americas_mls",
+     "arquivo": "americas_mls/lafc.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_mls/minnesota-united-fc",
+     "nome": "Minnesota United FC",
+     "colecao": "americas_mls",
+     "arquivo": "americas_mls/minnesota-united-fc.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_mls/nashville-sc",
+     "nome": "Nashville SC",
+     "colecao": "americas_mls",
+     "arquivo": "americas_mls/nashville-sc.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_mls/new-england-revolution",
+     "nome": "New England Revolution",
+     "colecao": "americas_mls",
+     "arquivo": "americas_mls/new-england-revolution.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_mls/new-york-city-fc",
+     "nome": "New York City FC",
+     "colecao": "americas_mls",
+     "arquivo": "americas_mls/new-york-city-fc.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_mls/orlando-city-sc",
+     "nome": "Orlando City SC",
+     "colecao": "americas_mls",
+     "arquivo": "americas_mls/orlando-city-sc.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_mls/philadelphia-union",
+     "nome": "Philadelphia Union",
+     "colecao": "americas_mls",
+     "arquivo": "americas_mls/philadelphia-union.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_mls/portland-timbers",
+     "nome": "Portland Timbers",
+     "colecao": "americas_mls",
+     "arquivo": "americas_mls/portland-timbers.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_mls/real-salt-lake",
+     "nome": "Real Salt Lake",
+     "colecao": "americas_mls",
+     "arquivo": "americas_mls/real-salt-lake.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_mls/red-bull-new-york",
+     "nome": "Red Bull New York",
+     "colecao": "americas_mls",
+     "arquivo": "americas_mls/red-bull-new-york.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_mls/san-diego-fc",
+     "nome": "San Diego FC",
+     "colecao": "americas_mls",
+     "arquivo": "americas_mls/san-diego-fc.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_mls/san-jose-earthquakes",
+     "nome": "San Jose Earthquakes",
+     "colecao": "americas_mls",
+     "arquivo": "americas_mls/san-jose-earthquakes.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_mls/seattle-sounders-fc",
+     "nome": "Seattle Sounders FC",
+     "colecao": "americas_mls",
+     "arquivo": "americas_mls/seattle-sounders-fc.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_mls/sporting-kansas-city",
+     "nome": "Sporting Kansas City",
+     "colecao": "americas_mls",
+     "arquivo": "americas_mls/sporting-kansas-city.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_mls/st-louis-city-sc",
+     "nome": "St. Louis CITY SC",
+     "colecao": "americas_mls",
+     "arquivo": "americas_mls/st-louis-city-sc.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_mls/toronto-fc",
+     "nome": "Toronto FC",
+     "colecao": "americas_mls",
+     "arquivo": "americas_mls/toronto-fc.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_mls/vancouver-whitecaps",
+     "nome": "Vancouver Whitecaps",
+     "colecao": "americas_mls",
+     "arquivo": "americas_mls/vancouver-whitecaps.png",
+     "largura": 500,
+     "altura": 500
+    }
+   ]
+  },
+  {
+   "id": "americas_argentina",
+   "nome": "Argentina",
+   "total": 30,
+   "itens": [
+    {
+     "id": "americas_argentina/aldosivi",
+     "nome": "Aldosivi",
+     "colecao": "americas_argentina",
+     "arquivo": "americas_argentina/aldosivi.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_argentina/argentinos-juniors",
+     "nome": "Argentinos Juniors",
+     "colecao": "americas_argentina",
+     "arquivo": "americas_argentina/argentinos-juniors.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_argentina/atletico-tucuman",
+     "nome": "Atlético Tucumán",
+     "colecao": "americas_argentina",
+     "arquivo": "americas_argentina/atletico-tucuman.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_argentina/banfield",
+     "nome": "Banfield",
+     "colecao": "americas_argentina",
+     "arquivo": "americas_argentina/banfield.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_argentina/barracas-central",
+     "nome": "Barracas Central",
+     "colecao": "americas_argentina",
+     "arquivo": "americas_argentina/barracas-central.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_argentina/belgrano-cordoba",
+     "nome": "Belgrano (Córdoba)",
+     "colecao": "americas_argentina",
+     "arquivo": "americas_argentina/belgrano-cordoba.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_argentina/boca-juniors",
+     "nome": "Boca Juniors",
+     "colecao": "americas_argentina",
+     "arquivo": "americas_argentina/boca-juniors.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_argentina/central-cordoba-santiago-del-estero",
+     "nome": "Central Córdoba (Santiago del Estero)",
+     "colecao": "americas_argentina",
+     "arquivo": "americas_argentina/central-cordoba-santiago-del-estero.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_argentina/defensa-y-justicia",
+     "nome": "Defensa y Justicia",
+     "colecao": "americas_argentina",
+     "arquivo": "americas_argentina/defensa-y-justicia.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_argentina/deportivo-riestra",
+     "nome": "Deportivo Riestra",
+     "colecao": "americas_argentina",
+     "arquivo": "americas_argentina/deportivo-riestra.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_argentina/estudiantes-de-la-plata",
+     "nome": "Estudiantes de La Plata",
+     "colecao": "americas_argentina",
+     "arquivo": "americas_argentina/estudiantes-de-la-plata.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_argentina/estudiantes-de-rio-cuarto",
+     "nome": "Estudiantes de Río Cuarto",
+     "colecao": "americas_argentina",
+     "arquivo": "americas_argentina/estudiantes-de-rio-cuarto.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_argentina/gimnasia-mendoza",
+     "nome": "Gimnasia (Mendoza)",
+     "colecao": "americas_argentina",
+     "arquivo": "americas_argentina/gimnasia-mendoza.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_argentina/gimnasia-la-plata",
+     "nome": "Gimnasia La Plata",
+     "colecao": "americas_argentina",
+     "arquivo": "americas_argentina/gimnasia-la-plata.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_argentina/huracan",
+     "nome": "Huracán",
+     "colecao": "americas_argentina",
+     "arquivo": "americas_argentina/huracan.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_argentina/independiente",
+     "nome": "Independiente",
+     "colecao": "americas_argentina",
+     "arquivo": "americas_argentina/independiente.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_argentina/independiente-rivadavia",
+     "nome": "Independiente Rivadavia",
+     "colecao": "americas_argentina",
+     "arquivo": "americas_argentina/independiente-rivadavia.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_argentina/instituto-cordoba",
+     "nome": "Instituto (Córdoba)",
+     "colecao": "americas_argentina",
+     "arquivo": "americas_argentina/instituto-cordoba.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_argentina/lanus",
+     "nome": "Lanús",
+     "colecao": "americas_argentina",
+     "arquivo": "americas_argentina/lanus.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_argentina/newell-s-old-boys",
+     "nome": "Newell's Old Boys",
+     "colecao": "americas_argentina",
+     "arquivo": "americas_argentina/newell-s-old-boys.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_argentina/platense",
+     "nome": "Platense",
+     "colecao": "americas_argentina",
+     "arquivo": "americas_argentina/platense.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_argentina/racing-club",
+     "nome": "Racing Club",
+     "colecao": "americas_argentina",
+     "arquivo": "americas_argentina/racing-club.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_argentina/river-plate",
+     "nome": "River Plate",
+     "colecao": "americas_argentina",
+     "arquivo": "americas_argentina/river-plate.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_argentina/rosario-central",
+     "nome": "Rosario Central",
+     "colecao": "americas_argentina",
+     "arquivo": "americas_argentina/rosario-central.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_argentina/san-lorenzo",
+     "nome": "San Lorenzo",
+     "colecao": "americas_argentina",
+     "arquivo": "americas_argentina/san-lorenzo.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_argentina/sarmiento-junin",
+     "nome": "Sarmiento (Junín)",
+     "colecao": "americas_argentina",
+     "arquivo": "americas_argentina/sarmiento-junin.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_argentina/talleres-cordoba",
+     "nome": "Talleres (Córdoba)",
+     "colecao": "americas_argentina",
+     "arquivo": "americas_argentina/talleres-cordoba.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_argentina/tigre",
+     "nome": "Tigre",
+     "colecao": "americas_argentina",
+     "arquivo": "americas_argentina/tigre.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_argentina/union-santa-fe",
+     "nome": "Unión (Santa Fe)",
+     "colecao": "americas_argentina",
+     "arquivo": "americas_argentina/union-santa-fe.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_argentina/velez-sarsfield",
+     "nome": "Vélez Sarsfield",
+     "colecao": "americas_argentina",
+     "arquivo": "americas_argentina/velez-sarsfield.png",
+     "largura": 500,
+     "altura": 500
+    }
+   ]
+  },
+  {
+   "id": "americas_liga_mx",
+   "nome": "Liga MX (México)",
+   "total": 18,
+   "itens": [
+    {
+     "id": "americas_liga_mx/america",
+     "nome": "América",
+     "colecao": "americas_liga_mx",
+     "arquivo": "americas_liga_mx/america.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_liga_mx/atlante",
+     "nome": "Atlante",
+     "colecao": "americas_liga_mx",
+     "arquivo": "americas_liga_mx/atlante.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_liga_mx/atlas",
+     "nome": "Atlas",
+     "colecao": "americas_liga_mx",
+     "arquivo": "americas_liga_mx/atlas.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_liga_mx/atletico-de-san-luis",
+     "nome": "Atlético de San Luis",
+     "colecao": "americas_liga_mx",
+     "arquivo": "americas_liga_mx/atletico-de-san-luis.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_liga_mx/cruz-azul",
+     "nome": "Cruz Azul",
+     "colecao": "americas_liga_mx",
+     "arquivo": "americas_liga_mx/cruz-azul.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_liga_mx/fc-juarez",
+     "nome": "FC Juárez",
+     "colecao": "americas_liga_mx",
+     "arquivo": "americas_liga_mx/fc-juarez.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_liga_mx/guadalajara",
+     "nome": "Guadalajara",
+     "colecao": "americas_liga_mx",
+     "arquivo": "americas_liga_mx/guadalajara.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_liga_mx/leon",
+     "nome": "León",
+     "colecao": "americas_liga_mx",
+     "arquivo": "americas_liga_mx/leon.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_liga_mx/monterrey",
+     "nome": "Monterrey",
+     "colecao": "americas_liga_mx",
+     "arquivo": "americas_liga_mx/monterrey.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_liga_mx/necaxa",
+     "nome": "Necaxa",
+     "colecao": "americas_liga_mx",
+     "arquivo": "americas_liga_mx/necaxa.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_liga_mx/pachuca",
+     "nome": "Pachuca",
+     "colecao": "americas_liga_mx",
+     "arquivo": "americas_liga_mx/pachuca.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_liga_mx/puebla",
+     "nome": "Puebla",
+     "colecao": "americas_liga_mx",
+     "arquivo": "americas_liga_mx/puebla.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_liga_mx/pumas-unam",
+     "nome": "Pumas UNAM",
+     "colecao": "americas_liga_mx",
+     "arquivo": "americas_liga_mx/pumas-unam.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_liga_mx/queretaro",
+     "nome": "Querétaro",
+     "colecao": "americas_liga_mx",
+     "arquivo": "americas_liga_mx/queretaro.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_liga_mx/santos",
+     "nome": "Santos",
+     "colecao": "americas_liga_mx",
+     "arquivo": "americas_liga_mx/santos.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_liga_mx/tigres-uanl",
+     "nome": "Tigres UANL",
+     "colecao": "americas_liga_mx",
+     "arquivo": "americas_liga_mx/tigres-uanl.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_liga_mx/tijuana",
+     "nome": "Tijuana",
+     "colecao": "americas_liga_mx",
+     "arquivo": "americas_liga_mx/tijuana.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_liga_mx/toluca",
+     "nome": "Toluca",
+     "colecao": "americas_liga_mx",
+     "arquivo": "americas_liga_mx/toluca.png",
+     "largura": 500,
+     "altura": 500
+    }
+   ]
+  },
+  {
+   "id": "americas_colombia",
+   "nome": "Colômbia",
+   "total": 20,
+   "itens": [
+    {
+     "id": "americas_colombia/alianza-fc",
+     "nome": "Alianza FC",
+     "colecao": "americas_colombia",
+     "arquivo": "americas_colombia/alianza-fc.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_colombia/america-de-cali",
+     "nome": "América de Cali",
+     "colecao": "americas_colombia",
+     "arquivo": "americas_colombia/america-de-cali.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_colombia/atletico-bucaramanga",
+     "nome": "Atlético Bucaramanga",
+     "colecao": "americas_colombia",
+     "arquivo": "americas_colombia/atletico-bucaramanga.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_colombia/atletico-junior",
+     "nome": "Atlético Junior",
+     "colecao": "americas_colombia",
+     "arquivo": "americas_colombia/atletico-junior.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_colombia/atletico-nacional",
+     "nome": "Atlético Nacional",
+     "colecao": "americas_colombia",
+     "arquivo": "americas_colombia/atletico-nacional.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_colombia/boyaca-chico-fc",
+     "nome": "Boyacá Chicó FC",
+     "colecao": "americas_colombia",
+     "arquivo": "americas_colombia/boyaca-chico-fc.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_colombia/cucuta-deportivo",
+     "nome": "Cúcuta Deportivo",
+     "colecao": "americas_colombia",
+     "arquivo": "americas_colombia/cucuta-deportivo.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_colombia/deportes-tolima",
+     "nome": "Deportes Tolima",
+     "colecao": "americas_colombia",
+     "arquivo": "americas_colombia/deportes-tolima.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_colombia/deportivo-cali",
+     "nome": "Deportivo Cali",
+     "colecao": "americas_colombia",
+     "arquivo": "americas_colombia/deportivo-cali.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_colombia/deportivo-pasto",
+     "nome": "Deportivo Pasto",
+     "colecao": "americas_colombia",
+     "arquivo": "americas_colombia/deportivo-pasto.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_colombia/deportivo-pereira",
+     "nome": "Deportivo Pereira",
+     "colecao": "americas_colombia",
+     "arquivo": "americas_colombia/deportivo-pereira.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_colombia/fortaleza-ceif",
+     "nome": "Fortaleza CEIF",
+     "colecao": "americas_colombia",
+     "arquivo": "americas_colombia/fortaleza-ceif.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_colombia/independiente-medellin",
+     "nome": "Independiente Medellín",
+     "colecao": "americas_colombia",
+     "arquivo": "americas_colombia/independiente-medellin.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_colombia/independiente-santa-fe",
+     "nome": "Independiente Santa Fe",
+     "colecao": "americas_colombia",
+     "arquivo": "americas_colombia/independiente-santa-fe.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_colombia/internacional-de-bogota",
+     "nome": "Internacional de Bogotá",
+     "colecao": "americas_colombia",
+     "arquivo": "americas_colombia/internacional-de-bogota.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_colombia/jaguares-de-cordoba",
+     "nome": "Jaguares de Córdoba",
+     "colecao": "americas_colombia",
+     "arquivo": "americas_colombia/jaguares-de-cordoba.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_colombia/llaneros-fc",
+     "nome": "Llaneros FC",
+     "colecao": "americas_colombia",
+     "arquivo": "americas_colombia/llaneros-fc.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_colombia/millonarios",
+     "nome": "Millonarios",
+     "colecao": "americas_colombia",
+     "arquivo": "americas_colombia/millonarios.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_colombia/once-caldas",
+     "nome": "Once Caldas",
+     "colecao": "americas_colombia",
+     "arquivo": "americas_colombia/once-caldas.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_colombia/aguilas-doradas",
+     "nome": "Águilas Doradas",
+     "colecao": "americas_colombia",
+     "arquivo": "americas_colombia/aguilas-doradas.png",
+     "largura": 500,
+     "altura": 500
+    }
+   ]
+  },
+  {
+   "id": "americas_chile",
+   "nome": "Chile",
+   "total": 16,
+   "itens": [
+    {
+     "id": "americas_chile/audax-italiano",
+     "nome": "Audax Italiano",
+     "colecao": "americas_chile",
+     "arquivo": "americas_chile/audax-italiano.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_chile/cobresal",
+     "nome": "Cobresal",
+     "colecao": "americas_chile",
+     "arquivo": "americas_chile/cobresal.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_chile/colo-colo",
+     "nome": "Colo Colo",
+     "colecao": "americas_chile",
+     "arquivo": "americas_chile/colo-colo.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_chile/coquimbo-unido",
+     "nome": "Coquimbo Unido",
+     "colecao": "americas_chile",
+     "arquivo": "americas_chile/coquimbo-unido.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_chile/deportes-concepcion",
+     "nome": "Deportes Concepcion",
+     "colecao": "americas_chile",
+     "arquivo": "americas_chile/deportes-concepcion.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_chile/deportes-limache",
+     "nome": "Deportes Limache",
+     "colecao": "americas_chile",
+     "arquivo": "americas_chile/deportes-limache.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_chile/everton-cd",
+     "nome": "Everton CD",
+     "colecao": "americas_chile",
+     "arquivo": "americas_chile/everton-cd.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_chile/huachipato",
+     "nome": "Huachipato",
+     "colecao": "americas_chile",
+     "arquivo": "americas_chile/huachipato.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_chile/la-serena",
+     "nome": "La Serena",
+     "colecao": "americas_chile",
+     "arquivo": "americas_chile/la-serena.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_chile/o-higgins",
+     "nome": "O'Higgins",
+     "colecao": "americas_chile",
+     "arquivo": "americas_chile/o-higgins.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_chile/palestino",
+     "nome": "Palestino",
+     "colecao": "americas_chile",
+     "arquivo": "americas_chile/palestino.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_chile/universidad-catolica",
+     "nome": "Universidad Católica",
+     "colecao": "americas_chile",
+     "arquivo": "americas_chile/universidad-catolica.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_chile/universidad-de-chile",
+     "nome": "Universidad de Chile",
+     "colecao": "americas_chile",
+     "arquivo": "americas_chile/universidad-de-chile.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_chile/universidad-de-concepcion",
+     "nome": "Universidad de Concepción",
+     "colecao": "americas_chile",
+     "arquivo": "americas_chile/universidad-de-concepcion.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_chile/union-la-calera",
+     "nome": "Unión La Calera",
+     "colecao": "americas_chile",
+     "arquivo": "americas_chile/union-la-calera.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_chile/nublense",
+     "nome": "Ñublense",
+     "colecao": "americas_chile",
+     "arquivo": "americas_chile/nublense.png",
+     "largura": 500,
+     "altura": 500
+    }
+   ]
+  },
+  {
+   "id": "americas_peru",
+   "nome": "Peru",
+   "total": 18,
+   "itens": [
+    {
+     "id": "americas_peru/adt",
+     "nome": "ADT",
+     "colecao": "americas_peru",
+     "arquivo": "americas_peru/adt.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_peru/alianza-atletico",
+     "nome": "Alianza Atlético",
+     "colecao": "americas_peru",
+     "arquivo": "americas_peru/alianza-atletico.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_peru/alianza-lima",
+     "nome": "Alianza Lima",
+     "colecao": "americas_peru",
+     "arquivo": "americas_peru/alianza-lima.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_peru/atletico-grau",
+     "nome": "Atlético Grau",
+     "colecao": "americas_peru",
+     "arquivo": "americas_peru/atletico-grau.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_peru/cienciano-del-cusco",
+     "nome": "Cienciano del Cusco",
+     "colecao": "americas_peru",
+     "arquivo": "americas_peru/cienciano-del-cusco.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_peru/comerciantes-unidos",
+     "nome": "Comerciantes Unidos",
+     "colecao": "americas_peru",
+     "arquivo": "americas_peru/comerciantes-unidos.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_peru/cusco-fc",
+     "nome": "Cusco FC",
+     "colecao": "americas_peru",
+     "arquivo": "americas_peru/cusco-fc.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_peru/deportivo-garcilaso",
+     "nome": "Deportivo Garcilaso",
+     "colecao": "americas_peru",
+     "arquivo": "americas_peru/deportivo-garcilaso.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_peru/deportivo-moquegua",
+     "nome": "Deportivo Moquegua",
+     "colecao": "americas_peru",
+     "arquivo": "americas_peru/deportivo-moquegua.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_peru/fc-cajamarca",
+     "nome": "FC Cajamarca",
+     "colecao": "americas_peru",
+     "arquivo": "americas_peru/fc-cajamarca.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_peru/juan-pablo-ii",
+     "nome": "Juan Pablo II",
+     "colecao": "americas_peru",
+     "arquivo": "americas_peru/juan-pablo-ii.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_peru/los-chankas",
+     "nome": "Los Chankas",
+     "colecao": "americas_peru",
+     "arquivo": "americas_peru/los-chankas.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_peru/melgar",
+     "nome": "Melgar",
+     "colecao": "americas_peru",
+     "arquivo": "americas_peru/melgar.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_peru/sport-boys",
+     "nome": "Sport Boys",
+     "colecao": "americas_peru",
+     "arquivo": "americas_peru/sport-boys.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_peru/sport-huancayo",
+     "nome": "Sport Huancayo",
+     "colecao": "americas_peru",
+     "arquivo": "americas_peru/sport-huancayo.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_peru/sporting-cristal",
+     "nome": "Sporting Cristal",
+     "colecao": "americas_peru",
+     "arquivo": "americas_peru/sporting-cristal.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_peru/universitario",
+     "nome": "Universitario",
+     "colecao": "americas_peru",
+     "arquivo": "americas_peru/universitario.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_peru/utc",
+     "nome": "UTC",
+     "colecao": "americas_peru",
+     "arquivo": "americas_peru/utc.png",
+     "largura": 500,
+     "altura": 500
+    }
+   ]
+  },
+  {
+   "id": "americas_equador",
+   "nome": "Equador",
+   "total": 16,
+   "itens": [
+    {
+     "id": "americas_equador/aucas",
+     "nome": "Aucas",
+     "colecao": "americas_equador",
+     "arquivo": "americas_equador/aucas.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_equador/barcelona-sc",
+     "nome": "Barcelona SC",
+     "colecao": "americas_equador",
+     "arquivo": "americas_equador/barcelona-sc.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_equador/delfin",
+     "nome": "Delfín",
+     "colecao": "americas_equador",
+     "arquivo": "americas_equador/delfin.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_equador/deportivo-cuenca",
+     "nome": "Deportivo Cuenca",
+     "colecao": "americas_equador",
+     "arquivo": "americas_equador/deportivo-cuenca.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_equador/emelec",
+     "nome": "Emelec",
+     "colecao": "americas_equador",
+     "arquivo": "americas_equador/emelec.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_equador/guayaquil-city-fc",
+     "nome": "Guayaquil City FC",
+     "colecao": "americas_equador",
+     "arquivo": "americas_equador/guayaquil-city-fc.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_equador/independiente-del-valle",
+     "nome": "Independiente del Valle",
+     "colecao": "americas_equador",
+     "arquivo": "americas_equador/independiente-del-valle.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_equador/leones",
+     "nome": "Leones",
+     "colecao": "americas_equador",
+     "arquivo": "americas_equador/leones.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_equador/libertad-ecuador",
+     "nome": "Libertad (Ecuador)",
+     "colecao": "americas_equador",
+     "arquivo": "americas_equador/libertad-ecuador.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_equador/liga-de-quito",
+     "nome": "Liga de Quito",
+     "colecao": "americas_equador",
+     "arquivo": "americas_equador/liga-de-quito.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_equador/macara",
+     "nome": "Macará",
+     "colecao": "americas_equador",
+     "arquivo": "americas_equador/macara.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_equador/manta-f-c",
+     "nome": "Manta F.C.",
+     "colecao": "americas_equador",
+     "arquivo": "americas_equador/manta-f-c.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_equador/mushuc-runa",
+     "nome": "Mushuc Runa",
+     "colecao": "americas_equador",
+     "arquivo": "americas_equador/mushuc-runa.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_equador/orense",
+     "nome": "Orense",
+     "colecao": "americas_equador",
+     "arquivo": "americas_equador/orense.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_equador/tecnico-universitario",
+     "nome": "Técnico Universitario",
+     "colecao": "americas_equador",
+     "arquivo": "americas_equador/tecnico-universitario.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_equador/universidad-catolica-quito",
+     "nome": "Universidad Católica (Quito)",
+     "colecao": "americas_equador",
+     "arquivo": "americas_equador/universidad-catolica-quito.png",
+     "largura": 500,
+     "altura": 500
+    }
+   ]
+  },
+  {
+   "id": "americas_uruguay",
+   "nome": "Uruguai",
+   "total": 16,
+   "itens": [
+    {
+     "id": "americas_uruguay/albion-fc",
+     "nome": "Albion FC",
+     "colecao": "americas_uruguay",
+     "arquivo": "americas_uruguay/albion-fc.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_uruguay/boston-river",
+     "nome": "Boston River",
+     "colecao": "americas_uruguay",
+     "arquivo": "americas_uruguay/boston-river.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_uruguay/central-espanol-futbol-club",
+     "nome": "Central Español Fútbol Club",
+     "colecao": "americas_uruguay",
+     "arquivo": "americas_uruguay/central-espanol-futbol-club.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_uruguay/cerro",
+     "nome": "Cerro",
+     "colecao": "americas_uruguay",
+     "arquivo": "americas_uruguay/cerro.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_uruguay/cerro-largo",
+     "nome": "Cerro Largo",
+     "colecao": "americas_uruguay",
+     "arquivo": "americas_uruguay/cerro-largo.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_uruguay/danubio",
+     "nome": "Danubio",
+     "colecao": "americas_uruguay",
+     "arquivo": "americas_uruguay/danubio.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_uruguay/defensor-sporting",
+     "nome": "Defensor Sporting",
+     "colecao": "americas_uruguay",
+     "arquivo": "americas_uruguay/defensor-sporting.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_uruguay/deportivo-maldonado",
+     "nome": "Deportivo Maldonado",
+     "colecao": "americas_uruguay",
+     "arquivo": "americas_uruguay/deportivo-maldonado.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_uruguay/juventud",
+     "nome": "Juventud",
+     "colecao": "americas_uruguay",
+     "arquivo": "americas_uruguay/juventud.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_uruguay/liverpool",
+     "nome": "Liverpool",
+     "colecao": "americas_uruguay",
+     "arquivo": "americas_uruguay/liverpool.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_uruguay/montevideo-city-torque",
+     "nome": "Montevideo City Torque",
+     "colecao": "americas_uruguay",
+     "arquivo": "americas_uruguay/montevideo-city-torque.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_uruguay/montevideo-wanderers",
+     "nome": "Montevideo Wanderers",
+     "colecao": "americas_uruguay",
+     "arquivo": "americas_uruguay/montevideo-wanderers.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_uruguay/nacional",
+     "nome": "Nacional",
+     "colecao": "americas_uruguay",
+     "arquivo": "americas_uruguay/nacional.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_uruguay/penarol",
+     "nome": "Peñarol",
+     "colecao": "americas_uruguay",
+     "arquivo": "americas_uruguay/penarol.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_uruguay/progreso",
+     "nome": "Progreso",
+     "colecao": "americas_uruguay",
+     "arquivo": "americas_uruguay/progreso.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_uruguay/racing-montevideo",
+     "nome": "Racing (Montevideo)",
+     "colecao": "americas_uruguay",
+     "arquivo": "americas_uruguay/racing-montevideo.png",
+     "largura": 500,
+     "altura": 500
+    }
+   ]
+  },
+  {
+   "id": "americas_paraguai",
+   "nome": "Paraguai",
+   "total": 12,
+   "itens": [
+    {
+     "id": "americas_paraguai/2-de-mayo",
+     "nome": "2 de Mayo",
+     "colecao": "americas_paraguai",
+     "arquivo": "americas_paraguai/2-de-mayo.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_paraguai/cerro-porteno",
+     "nome": "Cerro Porteño",
+     "colecao": "americas_paraguai",
+     "arquivo": "americas_paraguai/cerro-porteno.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_paraguai/club-olimpia",
+     "nome": "Club Olimpia",
+     "colecao": "americas_paraguai",
+     "arquivo": "americas_paraguai/club-olimpia.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_paraguai/deportivo-recoleta",
+     "nome": "Deportivo Recoleta",
+     "colecao": "americas_paraguai",
+     "arquivo": "americas_paraguai/deportivo-recoleta.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_paraguai/guarani",
+     "nome": "Guaraní",
+     "colecao": "americas_paraguai",
+     "arquivo": "americas_paraguai/guarani.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_paraguai/libertad",
+     "nome": "Libertad",
+     "colecao": "americas_paraguai",
+     "arquivo": "americas_paraguai/libertad.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_paraguai/nacional-asuncion",
+     "nome": "Nacional Asunción",
+     "colecao": "americas_paraguai",
+     "arquivo": "americas_paraguai/nacional-asuncion.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_paraguai/rubio-nu",
+     "nome": "Rubio Ñú",
+     "colecao": "americas_paraguai",
+     "arquivo": "americas_paraguai/rubio-nu.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_paraguai/sportivo-ameliano",
+     "nome": "Sportivo Ameliano",
+     "colecao": "americas_paraguai",
+     "arquivo": "americas_paraguai/sportivo-ameliano.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_paraguai/sportivo-luqueno",
+     "nome": "Sportivo Luqueño",
+     "colecao": "americas_paraguai",
+     "arquivo": "americas_paraguai/sportivo-luqueno.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_paraguai/sportivo-san-lorenzo",
+     "nome": "Sportivo San Lorenzo",
+     "colecao": "americas_paraguai",
+     "arquivo": "americas_paraguai/sportivo-san-lorenzo.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "americas_paraguai/sportivo-trinidense",
+     "nome": "Sportivo Trinidense",
+     "colecao": "americas_paraguai",
+     "arquivo": "americas_paraguai/sportivo-trinidense.png",
+     "largura": 500,
+     "altura": 500
+    }
+   ]
+  },
+  {
+   "id": "europa_premier_league",
+   "nome": "Premier League",
+   "total": 20,
+   "itens": [
+    {
+     "id": "europa_premier_league/afc-bournemouth",
+     "nome": "AFC Bournemouth",
+     "colecao": "europa_premier_league",
+     "arquivo": "europa_premier_league/afc-bournemouth.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_premier_league/arsenal",
+     "nome": "Arsenal",
+     "colecao": "europa_premier_league",
+     "arquivo": "europa_premier_league/arsenal.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_premier_league/aston-villa",
+     "nome": "Aston Villa",
+     "colecao": "europa_premier_league",
+     "arquivo": "europa_premier_league/aston-villa.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_premier_league/brentford",
+     "nome": "Brentford",
+     "colecao": "europa_premier_league",
+     "arquivo": "europa_premier_league/brentford.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_premier_league/brighton-hove-albion",
+     "nome": "Brighton & Hove Albion",
+     "colecao": "europa_premier_league",
+     "arquivo": "europa_premier_league/brighton-hove-albion.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_premier_league/chelsea",
+     "nome": "Chelsea",
+     "colecao": "europa_premier_league",
+     "arquivo": "europa_premier_league/chelsea.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_premier_league/coventry-city",
+     "nome": "Coventry City",
+     "colecao": "europa_premier_league",
+     "arquivo": "europa_premier_league/coventry-city.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_premier_league/crystal-palace",
+     "nome": "Crystal Palace",
+     "colecao": "europa_premier_league",
+     "arquivo": "europa_premier_league/crystal-palace.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_premier_league/everton",
+     "nome": "Everton",
+     "colecao": "europa_premier_league",
+     "arquivo": "europa_premier_league/everton.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_premier_league/fulham",
+     "nome": "Fulham",
+     "colecao": "europa_premier_league",
+     "arquivo": "europa_premier_league/fulham.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_premier_league/hull-city",
+     "nome": "Hull City",
+     "colecao": "europa_premier_league",
+     "arquivo": "europa_premier_league/hull-city.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_premier_league/ipswich-town",
+     "nome": "Ipswich Town",
+     "colecao": "europa_premier_league",
+     "arquivo": "europa_premier_league/ipswich-town.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_premier_league/leeds-united",
+     "nome": "Leeds United",
+     "colecao": "europa_premier_league",
+     "arquivo": "europa_premier_league/leeds-united.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_premier_league/liverpool",
+     "nome": "Liverpool",
+     "colecao": "europa_premier_league",
+     "arquivo": "europa_premier_league/liverpool.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_premier_league/manchester-city",
+     "nome": "Manchester City",
+     "colecao": "europa_premier_league",
+     "arquivo": "europa_premier_league/manchester-city.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_premier_league/manchester-united",
+     "nome": "Manchester United",
+     "colecao": "europa_premier_league",
+     "arquivo": "europa_premier_league/manchester-united.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_premier_league/newcastle-united",
+     "nome": "Newcastle United",
+     "colecao": "europa_premier_league",
+     "arquivo": "europa_premier_league/newcastle-united.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_premier_league/nottingham-forest",
+     "nome": "Nottingham Forest",
+     "colecao": "europa_premier_league",
+     "arquivo": "europa_premier_league/nottingham-forest.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_premier_league/sunderland",
+     "nome": "Sunderland",
+     "colecao": "europa_premier_league",
+     "arquivo": "europa_premier_league/sunderland.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_premier_league/tottenham-hotspur",
+     "nome": "Tottenham Hotspur",
+     "colecao": "europa_premier_league",
+     "arquivo": "europa_premier_league/tottenham-hotspur.png",
+     "largura": 500,
+     "altura": 500
+    }
+   ]
+  },
+  {
+   "id": "europa_championship",
+   "nome": "Championship (Inglaterra)",
+   "total": 24,
+   "itens": [
+    {
+     "id": "europa_championship/birmingham-city",
+     "nome": "Birmingham City",
+     "colecao": "europa_championship",
+     "arquivo": "europa_championship/birmingham-city.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_championship/blackburn-rovers",
+     "nome": "Blackburn Rovers",
+     "colecao": "europa_championship",
+     "arquivo": "europa_championship/blackburn-rovers.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_championship/bolton-wanderers",
+     "nome": "Bolton Wanderers",
+     "colecao": "europa_championship",
+     "arquivo": "europa_championship/bolton-wanderers.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_championship/bristol-city",
+     "nome": "Bristol City",
+     "colecao": "europa_championship",
+     "arquivo": "europa_championship/bristol-city.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_championship/burnley",
+     "nome": "Burnley",
+     "colecao": "europa_championship",
+     "arquivo": "europa_championship/burnley.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_championship/cardiff-city",
+     "nome": "Cardiff City",
+     "colecao": "europa_championship",
+     "arquivo": "europa_championship/cardiff-city.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_championship/charlton-athletic",
+     "nome": "Charlton Athletic",
+     "colecao": "europa_championship",
+     "arquivo": "europa_championship/charlton-athletic.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_championship/derby-county",
+     "nome": "Derby County",
+     "colecao": "europa_championship",
+     "arquivo": "europa_championship/derby-county.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_championship/lincoln-city",
+     "nome": "Lincoln City",
+     "colecao": "europa_championship",
+     "arquivo": "europa_championship/lincoln-city.png",
+     "largura": 100,
+     "altura": 100
+    },
+    {
+     "id": "europa_championship/middlesbrough",
+     "nome": "Middlesbrough",
+     "colecao": "europa_championship",
+     "arquivo": "europa_championship/middlesbrough.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_championship/millwall",
+     "nome": "Millwall",
+     "colecao": "europa_championship",
+     "arquivo": "europa_championship/millwall.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_championship/norwich-city",
+     "nome": "Norwich City",
+     "colecao": "europa_championship",
+     "arquivo": "europa_championship/norwich-city.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_championship/portsmouth",
+     "nome": "Portsmouth",
+     "colecao": "europa_championship",
+     "arquivo": "europa_championship/portsmouth.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_championship/preston-north-end",
+     "nome": "Preston North End",
+     "colecao": "europa_championship",
+     "arquivo": "europa_championship/preston-north-end.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_championship/queens-park-rangers",
+     "nome": "Queens Park Rangers",
+     "colecao": "europa_championship",
+     "arquivo": "europa_championship/queens-park-rangers.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_championship/sheffield-united",
+     "nome": "Sheffield United",
+     "colecao": "europa_championship",
+     "arquivo": "europa_championship/sheffield-united.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_championship/southampton",
+     "nome": "Southampton",
+     "colecao": "europa_championship",
+     "arquivo": "europa_championship/southampton.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_championship/stoke-city",
+     "nome": "Stoke City",
+     "colecao": "europa_championship",
+     "arquivo": "europa_championship/stoke-city.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_championship/swansea-city",
+     "nome": "Swansea City",
+     "colecao": "europa_championship",
+     "arquivo": "europa_championship/swansea-city.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_championship/watford",
+     "nome": "Watford",
+     "colecao": "europa_championship",
+     "arquivo": "europa_championship/watford.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_championship/west-bromwich-albion",
+     "nome": "West Bromwich Albion",
+     "colecao": "europa_championship",
+     "arquivo": "europa_championship/west-bromwich-albion.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_championship/west-ham-united",
+     "nome": "West Ham United",
+     "colecao": "europa_championship",
+     "arquivo": "europa_championship/west-ham-united.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_championship/wolverhampton-wanderers",
+     "nome": "Wolverhampton Wanderers",
+     "colecao": "europa_championship",
+     "arquivo": "europa_championship/wolverhampton-wanderers.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_championship/wrexham",
+     "nome": "Wrexham",
+     "colecao": "europa_championship",
+     "arquivo": "europa_championship/wrexham.png",
+     "largura": 500,
+     "altura": 500
+    }
+   ]
+  },
+  {
+   "id": "europa_la_liga",
+   "nome": "La Liga",
+   "total": 20,
+   "itens": [
+    {
+     "id": "europa_la_liga/alaves",
+     "nome": "Alavés",
+     "colecao": "europa_la_liga",
+     "arquivo": "europa_la_liga/alaves.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_la_liga/athletic-club",
+     "nome": "Athletic Club",
+     "colecao": "europa_la_liga",
+     "arquivo": "europa_la_liga/athletic-club.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_la_liga/atletico-madrid",
+     "nome": "Atlético Madrid",
+     "colecao": "europa_la_liga",
+     "arquivo": "europa_la_liga/atletico-madrid.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_la_liga/barcelona",
+     "nome": "Barcelona",
+     "colecao": "europa_la_liga",
+     "arquivo": "europa_la_liga/barcelona.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_la_liga/celta-vigo",
+     "nome": "Celta Vigo",
+     "colecao": "europa_la_liga",
+     "arquivo": "europa_la_liga/celta-vigo.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_la_liga/deportivo",
+     "nome": "Deportivo",
+     "colecao": "europa_la_liga",
+     "arquivo": "europa_la_liga/deportivo.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_la_liga/elche",
+     "nome": "Elche",
+     "colecao": "europa_la_liga",
+     "arquivo": "europa_la_liga/elche.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_la_liga/espanyol",
+     "nome": "Espanyol",
+     "colecao": "europa_la_liga",
+     "arquivo": "europa_la_liga/espanyol.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_la_liga/getafe",
+     "nome": "Getafe",
+     "colecao": "europa_la_liga",
+     "arquivo": "europa_la_liga/getafe.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_la_liga/levante",
+     "nome": "Levante",
+     "colecao": "europa_la_liga",
+     "arquivo": "europa_la_liga/levante.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_la_liga/malaga",
+     "nome": "Málaga",
+     "colecao": "europa_la_liga",
+     "arquivo": "europa_la_liga/malaga.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_la_liga/osasuna",
+     "nome": "Osasuna",
+     "colecao": "europa_la_liga",
+     "arquivo": "europa_la_liga/osasuna.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_la_liga/racing-santander",
+     "nome": "Racing Santander",
+     "colecao": "europa_la_liga",
+     "arquivo": "europa_la_liga/racing-santander.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_la_liga/rayo-vallecano",
+     "nome": "Rayo Vallecano",
+     "colecao": "europa_la_liga",
+     "arquivo": "europa_la_liga/rayo-vallecano.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_la_liga/real-betis",
+     "nome": "Real Betis",
+     "colecao": "europa_la_liga",
+     "arquivo": "europa_la_liga/real-betis.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_la_liga/real-madrid",
+     "nome": "Real Madrid",
+     "colecao": "europa_la_liga",
+     "arquivo": "europa_la_liga/real-madrid.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_la_liga/real-sociedad",
+     "nome": "Real Sociedad",
+     "colecao": "europa_la_liga",
+     "arquivo": "europa_la_liga/real-sociedad.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_la_liga/sevilla",
+     "nome": "Sevilla",
+     "colecao": "europa_la_liga",
+     "arquivo": "europa_la_liga/sevilla.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_la_liga/valencia",
+     "nome": "Valencia",
+     "colecao": "europa_la_liga",
+     "arquivo": "europa_la_liga/valencia.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_la_liga/villarreal",
+     "nome": "Villarreal",
+     "colecao": "europa_la_liga",
+     "arquivo": "europa_la_liga/villarreal.png",
+     "largura": 500,
+     "altura": 500
+    }
+   ]
+  },
+  {
+   "id": "europa_la_liga_2",
+   "nome": "La Liga 2",
+   "total": 22,
+   "itens": [
+    {
+     "id": "europa_la_liga_2/albacete",
+     "nome": "Albacete",
+     "colecao": "europa_la_liga_2",
+     "arquivo": "europa_la_liga_2/albacete.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_la_liga_2/almeria",
+     "nome": "Almería",
+     "colecao": "europa_la_liga_2",
+     "arquivo": "europa_la_liga_2/almeria.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_la_liga_2/burgos",
+     "nome": "Burgos",
+     "colecao": "europa_la_liga_2",
+     "arquivo": "europa_la_liga_2/burgos.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_la_liga_2/castellon",
+     "nome": "Castellón",
+     "colecao": "europa_la_liga_2",
+     "arquivo": "europa_la_liga_2/castellon.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_la_liga_2/cd-sabadell",
+     "nome": "CD Sabadell",
+     "colecao": "europa_la_liga_2",
+     "arquivo": "europa_la_liga_2/cd-sabadell.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_la_liga_2/ceuta",
+     "nome": "Ceuta",
+     "colecao": "europa_la_liga_2",
+     "arquivo": "europa_la_liga_2/ceuta.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_la_liga_2/cadiz",
+     "nome": "Cádiz",
+     "colecao": "europa_la_liga_2",
+     "arquivo": "europa_la_liga_2/cadiz.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_la_liga_2/cordoba",
+     "nome": "Córdoba",
+     "colecao": "europa_la_liga_2",
+     "arquivo": "europa_la_liga_2/cordoba.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_la_liga_2/eibar",
+     "nome": "Eibar",
+     "colecao": "europa_la_liga_2",
+     "arquivo": "europa_la_liga_2/eibar.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_la_liga_2/eldense",
+     "nome": "Eldense",
+     "colecao": "europa_la_liga_2",
+     "arquivo": "europa_la_liga_2/eldense.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_la_liga_2/fc-andorra",
+     "nome": "FC Andorra",
+     "colecao": "europa_la_liga_2",
+     "arquivo": "europa_la_liga_2/fc-andorra.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_la_liga_2/girona",
+     "nome": "Girona",
+     "colecao": "europa_la_liga_2",
+     "arquivo": "europa_la_liga_2/girona.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_la_liga_2/granada",
+     "nome": "Granada",
+     "colecao": "europa_la_liga_2",
+     "arquivo": "europa_la_liga_2/granada.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_la_liga_2/las-palmas",
+     "nome": "Las Palmas",
+     "colecao": "europa_la_liga_2",
+     "arquivo": "europa_la_liga_2/las-palmas.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_la_liga_2/leganes",
+     "nome": "Leganés",
+     "colecao": "europa_la_liga_2",
+     "arquivo": "europa_la_liga_2/leganes.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_la_liga_2/mallorca",
+     "nome": "Mallorca",
+     "colecao": "europa_la_liga_2",
+     "arquivo": "europa_la_liga_2/mallorca.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_la_liga_2/rc-celta-fortuna",
+     "nome": "RC Celta Fortuna",
+     "colecao": "europa_la_liga_2",
+     "arquivo": "europa_la_liga_2/rc-celta-fortuna.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_la_liga_2/real-oviedo",
+     "nome": "Real Oviedo",
+     "colecao": "europa_la_liga_2",
+     "arquivo": "europa_la_liga_2/real-oviedo.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_la_liga_2/real-sociedad-ii",
+     "nome": "Real Sociedad II",
+     "colecao": "europa_la_liga_2",
+     "arquivo": "europa_la_liga_2/real-sociedad-ii.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_la_liga_2/real-valladolid",
+     "nome": "Real Valladolid",
+     "colecao": "europa_la_liga_2",
+     "arquivo": "europa_la_liga_2/real-valladolid.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_la_liga_2/sporting-gijon",
+     "nome": "Sporting Gijón",
+     "colecao": "europa_la_liga_2",
+     "arquivo": "europa_la_liga_2/sporting-gijon.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_la_liga_2/tenerife",
+     "nome": "Tenerife",
+     "colecao": "europa_la_liga_2",
+     "arquivo": "europa_la_liga_2/tenerife.png",
+     "largura": 500,
+     "altura": 500
+    }
+   ]
+  },
+  {
+   "id": "europa_serie_a",
+   "nome": "Serie A (Itália)",
+   "total": 20,
+   "itens": [
+    {
+     "id": "europa_serie_a/ac-milan",
+     "nome": "AC Milan",
+     "colecao": "europa_serie_a",
+     "arquivo": "europa_serie_a/ac-milan.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_serie_a/as-roma",
+     "nome": "AS Roma",
+     "colecao": "europa_serie_a",
+     "arquivo": "europa_serie_a/as-roma.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_serie_a/atalanta",
+     "nome": "Atalanta",
+     "colecao": "europa_serie_a",
+     "arquivo": "europa_serie_a/atalanta.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_serie_a/bologna",
+     "nome": "Bologna",
+     "colecao": "europa_serie_a",
+     "arquivo": "europa_serie_a/bologna.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_serie_a/cagliari",
+     "nome": "Cagliari",
+     "colecao": "europa_serie_a",
+     "arquivo": "europa_serie_a/cagliari.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_serie_a/como",
+     "nome": "Como",
+     "colecao": "europa_serie_a",
+     "arquivo": "europa_serie_a/como.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_serie_a/fiorentina",
+     "nome": "Fiorentina",
+     "colecao": "europa_serie_a",
+     "arquivo": "europa_serie_a/fiorentina.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_serie_a/frosinone",
+     "nome": "Frosinone",
+     "colecao": "europa_serie_a",
+     "arquivo": "europa_serie_a/frosinone.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_serie_a/genoa",
+     "nome": "Genoa",
+     "colecao": "europa_serie_a",
+     "arquivo": "europa_serie_a/genoa.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_serie_a/internazionale",
+     "nome": "Internazionale",
+     "colecao": "europa_serie_a",
+     "arquivo": "europa_serie_a/internazionale.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_serie_a/juventus",
+     "nome": "Juventus",
+     "colecao": "europa_serie_a",
+     "arquivo": "europa_serie_a/juventus.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_serie_a/lazio",
+     "nome": "Lazio",
+     "colecao": "europa_serie_a",
+     "arquivo": "europa_serie_a/lazio.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_serie_a/lecce",
+     "nome": "Lecce",
+     "colecao": "europa_serie_a",
+     "arquivo": "europa_serie_a/lecce.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_serie_a/monza",
+     "nome": "Monza",
+     "colecao": "europa_serie_a",
+     "arquivo": "europa_serie_a/monza.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_serie_a/napoli",
+     "nome": "Napoli",
+     "colecao": "europa_serie_a",
+     "arquivo": "europa_serie_a/napoli.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_serie_a/parma",
+     "nome": "Parma",
+     "colecao": "europa_serie_a",
+     "arquivo": "europa_serie_a/parma.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_serie_a/sassuolo",
+     "nome": "Sassuolo",
+     "colecao": "europa_serie_a",
+     "arquivo": "europa_serie_a/sassuolo.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_serie_a/torino",
+     "nome": "Torino",
+     "colecao": "europa_serie_a",
+     "arquivo": "europa_serie_a/torino.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_serie_a/udinese",
+     "nome": "Udinese",
+     "colecao": "europa_serie_a",
+     "arquivo": "europa_serie_a/udinese.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_serie_a/venezia",
+     "nome": "Venezia",
+     "colecao": "europa_serie_a",
+     "arquivo": "europa_serie_a/venezia.png",
+     "largura": 500,
+     "altura": 500
+    }
+   ]
+  },
+  {
+   "id": "europa_serie_b_it",
+   "nome": "Serie B (Itália)",
+   "total": 20,
+   "itens": [
+    {
+     "id": "europa_serie_b_it/arezzo",
+     "nome": "Arezzo",
+     "colecao": "europa_serie_b_it",
+     "arquivo": "europa_serie_b_it/arezzo.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_serie_b_it/ascoli",
+     "nome": "Ascoli",
+     "colecao": "europa_serie_b_it",
+     "arquivo": "europa_serie_b_it/ascoli.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_serie_b_it/benevento",
+     "nome": "Benevento",
+     "colecao": "europa_serie_b_it",
+     "arquivo": "europa_serie_b_it/benevento.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_serie_b_it/carrarese",
+     "nome": "Carrarese",
+     "colecao": "europa_serie_b_it",
+     "arquivo": "europa_serie_b_it/carrarese.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_serie_b_it/catanzaro",
+     "nome": "Catanzaro",
+     "colecao": "europa_serie_b_it",
+     "arquivo": "europa_serie_b_it/catanzaro.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_serie_b_it/cesena",
+     "nome": "Cesena",
+     "colecao": "europa_serie_b_it",
+     "arquivo": "europa_serie_b_it/cesena.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_serie_b_it/cremonese",
+     "nome": "Cremonese",
+     "colecao": "europa_serie_b_it",
+     "arquivo": "europa_serie_b_it/cremonese.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_serie_b_it/empoli",
+     "nome": "Empoli",
+     "colecao": "europa_serie_b_it",
+     "arquivo": "europa_serie_b_it/empoli.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_serie_b_it/hellas-verona",
+     "nome": "Hellas Verona",
+     "colecao": "europa_serie_b_it",
+     "arquivo": "europa_serie_b_it/hellas-verona.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_serie_b_it/juve-stabia",
+     "nome": "Juve Stabia",
+     "colecao": "europa_serie_b_it",
+     "arquivo": "europa_serie_b_it/juve-stabia.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_serie_b_it/mantova",
+     "nome": "Mantova",
+     "colecao": "europa_serie_b_it",
+     "arquivo": "europa_serie_b_it/mantova.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_serie_b_it/modena",
+     "nome": "Modena",
+     "colecao": "europa_serie_b_it",
+     "arquivo": "europa_serie_b_it/modena.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_serie_b_it/padova",
+     "nome": "Padova",
+     "colecao": "europa_serie_b_it",
+     "arquivo": "europa_serie_b_it/padova.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_serie_b_it/palermo",
+     "nome": "Palermo",
+     "colecao": "europa_serie_b_it",
+     "arquivo": "europa_serie_b_it/palermo.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_serie_b_it/pisa",
+     "nome": "Pisa",
+     "colecao": "europa_serie_b_it",
+     "arquivo": "europa_serie_b_it/pisa.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_serie_b_it/sampdoria",
+     "nome": "Sampdoria",
+     "colecao": "europa_serie_b_it",
+     "arquivo": "europa_serie_b_it/sampdoria.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_serie_b_it/sudtirol",
+     "nome": "Sudtirol",
+     "colecao": "europa_serie_b_it",
+     "arquivo": "europa_serie_b_it/sudtirol.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_serie_b_it/us-avellino",
+     "nome": "US Avellino",
+     "colecao": "europa_serie_b_it",
+     "arquivo": "europa_serie_b_it/us-avellino.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_serie_b_it/vicenza",
+     "nome": "Vicenza",
+     "colecao": "europa_serie_b_it",
+     "arquivo": "europa_serie_b_it/vicenza.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_serie_b_it/virtus-entella",
+     "nome": "Virtus Entella",
+     "colecao": "europa_serie_b_it",
+     "arquivo": "europa_serie_b_it/virtus-entella.png",
+     "largura": 500,
+     "altura": 500
+    }
+   ]
+  },
+  {
+   "id": "europa_bundesliga",
+   "nome": "Bundesliga",
+   "total": 18,
+   "itens": [
+    {
+     "id": "europa_bundesliga/1-fc-union-berlin",
+     "nome": "1. FC Union Berlin",
+     "colecao": "europa_bundesliga",
+     "arquivo": "europa_bundesliga/1-fc-union-berlin.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_bundesliga/bayer-leverkusen",
+     "nome": "Bayer Leverkusen",
+     "colecao": "europa_bundesliga",
+     "arquivo": "europa_bundesliga/bayer-leverkusen.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_bundesliga/bayern-munich",
+     "nome": "Bayern Munich",
+     "colecao": "europa_bundesliga",
+     "arquivo": "europa_bundesliga/bayern-munich.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_bundesliga/borussia-dortmund",
+     "nome": "Borussia Dortmund",
+     "colecao": "europa_bundesliga",
+     "arquivo": "europa_bundesliga/borussia-dortmund.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_bundesliga/borussia-monchengladbach",
+     "nome": "Borussia Mönchengladbach",
+     "colecao": "europa_bundesliga",
+     "arquivo": "europa_bundesliga/borussia-monchengladbach.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_bundesliga/eintracht-frankfurt",
+     "nome": "Eintracht Frankfurt",
+     "colecao": "europa_bundesliga",
+     "arquivo": "europa_bundesliga/eintracht-frankfurt.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_bundesliga/fc-augsburg",
+     "nome": "FC Augsburg",
+     "colecao": "europa_bundesliga",
+     "arquivo": "europa_bundesliga/fc-augsburg.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_bundesliga/fc-cologne",
+     "nome": "FC Cologne",
+     "colecao": "europa_bundesliga",
+     "arquivo": "europa_bundesliga/fc-cologne.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_bundesliga/hamburg-sv",
+     "nome": "Hamburg SV",
+     "colecao": "europa_bundesliga",
+     "arquivo": "europa_bundesliga/hamburg-sv.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_bundesliga/mainz",
+     "nome": "Mainz",
+     "colecao": "europa_bundesliga",
+     "arquivo": "europa_bundesliga/mainz.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_bundesliga/rb-leipzig",
+     "nome": "RB Leipzig",
+     "colecao": "europa_bundesliga",
+     "arquivo": "europa_bundesliga/rb-leipzig.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_bundesliga/sc-freiburg",
+     "nome": "SC Freiburg",
+     "colecao": "europa_bundesliga",
+     "arquivo": "europa_bundesliga/sc-freiburg.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_bundesliga/sc-paderborn-07",
+     "nome": "SC Paderborn 07",
+     "colecao": "europa_bundesliga",
+     "arquivo": "europa_bundesliga/sc-paderborn-07.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_bundesliga/schalke-04",
+     "nome": "Schalke 04",
+     "colecao": "europa_bundesliga",
+     "arquivo": "europa_bundesliga/schalke-04.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_bundesliga/sv-elversberg",
+     "nome": "SV Elversberg",
+     "colecao": "europa_bundesliga",
+     "arquivo": "europa_bundesliga/sv-elversberg.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_bundesliga/tsg-hoffenheim",
+     "nome": "TSG Hoffenheim",
+     "colecao": "europa_bundesliga",
+     "arquivo": "europa_bundesliga/tsg-hoffenheim.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_bundesliga/vfb-stuttgart",
+     "nome": "VfB Stuttgart",
+     "colecao": "europa_bundesliga",
+     "arquivo": "europa_bundesliga/vfb-stuttgart.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_bundesliga/werder-bremen",
+     "nome": "Werder Bremen",
+     "colecao": "europa_bundesliga",
+     "arquivo": "europa_bundesliga/werder-bremen.png",
+     "largura": 500,
+     "altura": 500
+    }
+   ]
+  },
+  {
+   "id": "europa_bundesliga_2",
+   "nome": "Bundesliga 2",
+   "total": 18,
+   "itens": [
+    {
+     "id": "europa_bundesliga_2/1-fc-heidenheim-1846",
+     "nome": "1. FC Heidenheim 1846",
+     "colecao": "europa_bundesliga_2",
+     "arquivo": "europa_bundesliga_2/1-fc-heidenheim-1846.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_bundesliga_2/1-fc-magdeburg",
+     "nome": "1. FC Magdeburg",
+     "colecao": "europa_bundesliga_2",
+     "arquivo": "europa_bundesliga_2/1-fc-magdeburg.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_bundesliga_2/1-fc-nurnberg",
+     "nome": "1. FC Nürnberg",
+     "colecao": "europa_bundesliga_2",
+     "arquivo": "europa_bundesliga_2/1-fc-nurnberg.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_bundesliga_2/arminia-bielefeld",
+     "nome": "Arminia Bielefeld",
+     "colecao": "europa_bundesliga_2",
+     "arquivo": "europa_bundesliga_2/arminia-bielefeld.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_bundesliga_2/dynamo-dresden",
+     "nome": "Dynamo Dresden",
+     "colecao": "europa_bundesliga_2",
+     "arquivo": "europa_bundesliga_2/dynamo-dresden.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_bundesliga_2/energie-cottbus",
+     "nome": "Energie Cottbus",
+     "colecao": "europa_bundesliga_2",
+     "arquivo": "europa_bundesliga_2/energie-cottbus.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_bundesliga_2/hannover-96",
+     "nome": "Hannover 96",
+     "colecao": "europa_bundesliga_2",
+     "arquivo": "europa_bundesliga_2/hannover-96.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_bundesliga_2/hertha-berlin",
+     "nome": "Hertha Berlin",
+     "colecao": "europa_bundesliga_2",
+     "arquivo": "europa_bundesliga_2/hertha-berlin.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_bundesliga_2/holstein-kiel",
+     "nome": "Holstein Kiel",
+     "colecao": "europa_bundesliga_2",
+     "arquivo": "europa_bundesliga_2/holstein-kiel.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_bundesliga_2/kaiserslautern",
+     "nome": "Kaiserslautern",
+     "colecao": "europa_bundesliga_2",
+     "arquivo": "europa_bundesliga_2/kaiserslautern.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_bundesliga_2/karlsruher-sc",
+     "nome": "Karlsruher SC",
+     "colecao": "europa_bundesliga_2",
+     "arquivo": "europa_bundesliga_2/karlsruher-sc.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_bundesliga_2/spvgg-greuther-furth",
+     "nome": "SpVgg Greuther Fürth",
+     "colecao": "europa_bundesliga_2",
+     "arquivo": "europa_bundesliga_2/spvgg-greuther-furth.png",
+     "largura": 250,
+     "altura": 386
+    },
+    {
+     "id": "europa_bundesliga_2/st-pauli",
+     "nome": "St. Pauli",
+     "colecao": "europa_bundesliga_2",
+     "arquivo": "europa_bundesliga_2/st-pauli.png",
+     "largura": 460,
+     "altura": 460
+    },
+    {
+     "id": "europa_bundesliga_2/sv-darmstadt-98",
+     "nome": "SV Darmstadt 98",
+     "colecao": "europa_bundesliga_2",
+     "arquivo": "europa_bundesliga_2/sv-darmstadt-98.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_bundesliga_2/tsv-eintracht-braunschweig",
+     "nome": "TSV Eintracht Braunschweig",
+     "colecao": "europa_bundesliga_2",
+     "arquivo": "europa_bundesliga_2/tsv-eintracht-braunschweig.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_bundesliga_2/vfl-bochum",
+     "nome": "VfL Bochum",
+     "colecao": "europa_bundesliga_2",
+     "arquivo": "europa_bundesliga_2/vfl-bochum.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_bundesliga_2/vfl-osnabruck",
+     "nome": "VfL Osnabruck",
+     "colecao": "europa_bundesliga_2",
+     "arquivo": "europa_bundesliga_2/vfl-osnabruck.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_bundesliga_2/vfl-wolfsburg",
+     "nome": "VfL Wolfsburg",
+     "colecao": "europa_bundesliga_2",
+     "arquivo": "europa_bundesliga_2/vfl-wolfsburg.png",
+     "largura": 500,
+     "altura": 500
+    }
+   ]
+  },
+  {
+   "id": "europa_ligue_1",
+   "nome": "Ligue 1 (França)",
+   "total": 18,
+   "itens": [
+    {
+     "id": "europa_ligue_1/aj-auxerre",
+     "nome": "AJ Auxerre",
+     "colecao": "europa_ligue_1",
+     "arquivo": "europa_ligue_1/aj-auxerre.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_ligue_1/angers",
+     "nome": "Angers",
+     "colecao": "europa_ligue_1",
+     "arquivo": "europa_ligue_1/angers.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_ligue_1/as-monaco",
+     "nome": "AS Monaco",
+     "colecao": "europa_ligue_1",
+     "arquivo": "europa_ligue_1/as-monaco.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_ligue_1/brest",
+     "nome": "Brest",
+     "colecao": "europa_ligue_1",
+     "arquivo": "europa_ligue_1/brest.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_ligue_1/le-havre-ac",
+     "nome": "Le Havre AC",
+     "colecao": "europa_ligue_1",
+     "arquivo": "europa_ligue_1/le-havre-ac.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_ligue_1/le-mans",
+     "nome": "Le Mans",
+     "colecao": "europa_ligue_1",
+     "arquivo": "europa_ligue_1/le-mans.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_ligue_1/lens",
+     "nome": "Lens",
+     "colecao": "europa_ligue_1",
+     "arquivo": "europa_ligue_1/lens.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_ligue_1/lille",
+     "nome": "Lille",
+     "colecao": "europa_ligue_1",
+     "arquivo": "europa_ligue_1/lille.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_ligue_1/lorient",
+     "nome": "Lorient",
+     "colecao": "europa_ligue_1",
+     "arquivo": "europa_ligue_1/lorient.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_ligue_1/lyon",
+     "nome": "Lyon",
+     "colecao": "europa_ligue_1",
+     "arquivo": "europa_ligue_1/lyon.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_ligue_1/marseille",
+     "nome": "Marseille",
+     "colecao": "europa_ligue_1",
+     "arquivo": "europa_ligue_1/marseille.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_ligue_1/nice",
+     "nome": "Nice",
+     "colecao": "europa_ligue_1",
+     "arquivo": "europa_ligue_1/nice.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_ligue_1/paris-fc",
+     "nome": "Paris FC",
+     "colecao": "europa_ligue_1",
+     "arquivo": "europa_ligue_1/paris-fc.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_ligue_1/paris-saint-germain",
+     "nome": "Paris Saint-Germain",
+     "colecao": "europa_ligue_1",
+     "arquivo": "europa_ligue_1/paris-saint-germain.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_ligue_1/stade-rennais",
+     "nome": "Stade Rennais",
+     "colecao": "europa_ligue_1",
+     "arquivo": "europa_ligue_1/stade-rennais.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_ligue_1/strasbourg",
+     "nome": "Strasbourg",
+     "colecao": "europa_ligue_1",
+     "arquivo": "europa_ligue_1/strasbourg.png",
+     "largura": 200,
+     "altura": 200
+    },
+    {
+     "id": "europa_ligue_1/toulouse",
+     "nome": "Toulouse",
+     "colecao": "europa_ligue_1",
+     "arquivo": "europa_ligue_1/toulouse.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_ligue_1/troyes",
+     "nome": "Troyes",
+     "colecao": "europa_ligue_1",
+     "arquivo": "europa_ligue_1/troyes.png",
+     "largura": 500,
+     "altura": 500
+    }
+   ]
+  },
+  {
+   "id": "europa_primeira_liga",
+   "nome": "Primeira Liga (Portugal)",
+   "total": 18,
+   "itens": [
+    {
+     "id": "europa_primeira_liga/academico-de-viseu",
+     "nome": "Académico de Viseu",
+     "colecao": "europa_primeira_liga",
+     "arquivo": "europa_primeira_liga/academico-de-viseu.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_primeira_liga/alverca",
+     "nome": "Alverca",
+     "colecao": "europa_primeira_liga",
+     "arquivo": "europa_primeira_liga/alverca.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_primeira_liga/arouca",
+     "nome": "Arouca",
+     "colecao": "europa_primeira_liga",
+     "arquivo": "europa_primeira_liga/arouca.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_primeira_liga/benfica",
+     "nome": "Benfica",
+     "colecao": "europa_primeira_liga",
+     "arquivo": "europa_primeira_liga/benfica.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_primeira_liga/braga",
+     "nome": "Braga",
+     "colecao": "europa_primeira_liga",
+     "arquivo": "europa_primeira_liga/braga.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_primeira_liga/c-d-nacional",
+     "nome": "C.D. Nacional",
+     "colecao": "europa_primeira_liga",
+     "arquivo": "europa_primeira_liga/c-d-nacional.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_primeira_liga/casa-pia",
+     "nome": "Casa Pia",
+     "colecao": "europa_primeira_liga",
+     "arquivo": "europa_primeira_liga/casa-pia.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_primeira_liga/estoril",
+     "nome": "Estoril",
+     "colecao": "europa_primeira_liga",
+     "arquivo": "europa_primeira_liga/estoril.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_primeira_liga/estrela",
+     "nome": "Estrela",
+     "colecao": "europa_primeira_liga",
+     "arquivo": "europa_primeira_liga/estrela.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_primeira_liga/fc-famalicao",
+     "nome": "FC Famalicao",
+     "colecao": "europa_primeira_liga",
+     "arquivo": "europa_primeira_liga/fc-famalicao.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_primeira_liga/fc-porto",
+     "nome": "FC Porto",
+     "colecao": "europa_primeira_liga",
+     "arquivo": "europa_primeira_liga/fc-porto.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_primeira_liga/gil-vicente",
+     "nome": "Gil Vicente",
+     "colecao": "europa_primeira_liga",
+     "arquivo": "europa_primeira_liga/gil-vicente.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_primeira_liga/maritimo",
+     "nome": "Maritimo",
+     "colecao": "europa_primeira_liga",
+     "arquivo": "europa_primeira_liga/maritimo.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_primeira_liga/moreirense",
+     "nome": "Moreirense",
+     "colecao": "europa_primeira_liga",
+     "arquivo": "europa_primeira_liga/moreirense.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_primeira_liga/rio-ave",
+     "nome": "Rio Ave",
+     "colecao": "europa_primeira_liga",
+     "arquivo": "europa_primeira_liga/rio-ave.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_primeira_liga/santa-clara",
+     "nome": "Santa Clara",
+     "colecao": "europa_primeira_liga",
+     "arquivo": "europa_primeira_liga/santa-clara.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_primeira_liga/sporting-cp",
+     "nome": "Sporting CP",
+     "colecao": "europa_primeira_liga",
+     "arquivo": "europa_primeira_liga/sporting-cp.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_primeira_liga/vitoria-de-guimaraes",
+     "nome": "Vitória de Guimaraes",
+     "colecao": "europa_primeira_liga",
+     "arquivo": "europa_primeira_liga/vitoria-de-guimaraes.png",
+     "largura": 500,
+     "altura": 500
+    }
+   ]
+  },
+  {
+   "id": "europa_eredivisie",
+   "nome": "Eredivisie (Holanda)",
+   "total": 18,
+   "itens": [
+    {
+     "id": "europa_eredivisie/ado-den-haag",
+     "nome": "ADO Den Haag",
+     "colecao": "europa_eredivisie",
+     "arquivo": "europa_eredivisie/ado-den-haag.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_eredivisie/ajax-amsterdam",
+     "nome": "Ajax Amsterdam",
+     "colecao": "europa_eredivisie",
+     "arquivo": "europa_eredivisie/ajax-amsterdam.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_eredivisie/az-alkmaar",
+     "nome": "AZ Alkmaar",
+     "colecao": "europa_eredivisie",
+     "arquivo": "europa_eredivisie/az-alkmaar.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_eredivisie/excelsior",
+     "nome": "Excelsior",
+     "colecao": "europa_eredivisie",
+     "arquivo": "europa_eredivisie/excelsior.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_eredivisie/fc-groningen",
+     "nome": "FC Groningen",
+     "colecao": "europa_eredivisie",
+     "arquivo": "europa_eredivisie/fc-groningen.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_eredivisie/fc-twente",
+     "nome": "FC Twente",
+     "colecao": "europa_eredivisie",
+     "arquivo": "europa_eredivisie/fc-twente.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_eredivisie/fc-utrecht",
+     "nome": "FC Utrecht",
+     "colecao": "europa_eredivisie",
+     "arquivo": "europa_eredivisie/fc-utrecht.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_eredivisie/feyenoord-rotterdam",
+     "nome": "Feyenoord Rotterdam",
+     "colecao": "europa_eredivisie",
+     "arquivo": "europa_eredivisie/feyenoord-rotterdam.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_eredivisie/fortuna-sittard",
+     "nome": "Fortuna Sittard",
+     "colecao": "europa_eredivisie",
+     "arquivo": "europa_eredivisie/fortuna-sittard.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_eredivisie/go-ahead-eagles",
+     "nome": "Go Ahead Eagles",
+     "colecao": "europa_eredivisie",
+     "arquivo": "europa_eredivisie/go-ahead-eagles.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_eredivisie/heerenveen",
+     "nome": "Heerenveen",
+     "colecao": "europa_eredivisie",
+     "arquivo": "europa_eredivisie/heerenveen.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_eredivisie/nec-nijmegen",
+     "nome": "NEC Nijmegen",
+     "colecao": "europa_eredivisie",
+     "arquivo": "europa_eredivisie/nec-nijmegen.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_eredivisie/pec-zwolle",
+     "nome": "PEC Zwolle",
+     "colecao": "europa_eredivisie",
+     "arquivo": "europa_eredivisie/pec-zwolle.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_eredivisie/psv-eindhoven",
+     "nome": "PSV Eindhoven",
+     "colecao": "europa_eredivisie",
+     "arquivo": "europa_eredivisie/psv-eindhoven.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_eredivisie/sc-cambuur",
+     "nome": "SC Cambuur",
+     "colecao": "europa_eredivisie",
+     "arquivo": "europa_eredivisie/sc-cambuur.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_eredivisie/sparta-rotterdam",
+     "nome": "Sparta Rotterdam",
+     "colecao": "europa_eredivisie",
+     "arquivo": "europa_eredivisie/sparta-rotterdam.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_eredivisie/telstar",
+     "nome": "Telstar",
+     "colecao": "europa_eredivisie",
+     "arquivo": "europa_eredivisie/telstar.png",
+     "largura": 500,
+     "altura": 500
+    },
+    {
+     "id": "europa_eredivisie/willem-ii",
+     "nome": "Willem II",
+     "colecao": "europa_eredivisie",
+     "arquivo": "europa_eredivisie/willem-ii.png",
+     "largura": 500,
+     "altura": 500
+    }
+   ]
+  },
+  {
+   "id": "estados_eua",
+   "nome": "Estados dos EUA",
+   "total": 50,
+   "itens": [
+    {
+     "id": "estados_eua/alabama",
+     "nome": "Alabama",
+     "colecao": "estados_eua",
+     "arquivo": "estados_eua/alabama.png",
+     "largura": 640,
+     "altura": 427
+    },
+    {
+     "id": "estados_eua/alasca",
+     "nome": "Alasca",
+     "colecao": "estados_eua",
+     "arquivo": "estados_eua/alasca.png",
+     "largura": 640,
+     "altura": 452
+    },
+    {
+     "id": "estados_eua/arizona",
+     "nome": "Arizona",
+     "colecao": "estados_eua",
+     "arquivo": "estados_eua/arizona.png",
+     "largura": 640,
+     "altura": 427
+    },
+    {
+     "id": "estados_eua/arkansas",
+     "nome": "Arkansas",
+     "colecao": "estados_eua",
+     "arquivo": "estados_eua/arkansas.png",
+     "largura": 640,
+     "altura": 427
+    },
+    {
+     "id": "estados_eua/california",
+     "nome": "Califórnia",
+     "colecao": "estados_eua",
+     "arquivo": "estados_eua/california.png",
+     "largura": 640,
+     "altura": 427
+    },
+    {
+     "id": "estados_eua/carolina-do-norte",
+     "nome": "Carolina do Norte",
+     "colecao": "estados_eua",
+     "arquivo": "estados_eua/carolina-do-norte.png",
+     "largura": 640,
+     "altura": 427
+    },
+    {
+     "id": "estados_eua/carolina-do-sul",
+     "nome": "Carolina do Sul",
+     "colecao": "estados_eua",
+     "arquivo": "estados_eua/carolina-do-sul.png",
+     "largura": 640,
+     "altura": 427
+    },
+    {
+     "id": "estados_eua/colorado",
+     "nome": "Colorado",
+     "colecao": "estados_eua",
+     "arquivo": "estados_eua/colorado.png",
+     "largura": 640,
+     "altura": 427
+    },
+    {
+     "id": "estados_eua/connecticut",
+     "nome": "Connecticut",
+     "colecao": "estados_eua",
+     "arquivo": "estados_eua/connecticut.png",
+     "largura": 640,
+     "altura": 504
+    },
+    {
+     "id": "estados_eua/dakota-do-norte",
+     "nome": "Dakota do Norte",
+     "colecao": "estados_eua",
+     "arquivo": "estados_eua/dakota-do-norte.png",
+     "largura": 640,
+     "altura": 504
+    },
+    {
+     "id": "estados_eua/dakota-do-sul",
+     "nome": "Dakota do Sul",
+     "colecao": "estados_eua",
+     "arquivo": "estados_eua/dakota-do-sul.png",
+     "largura": 640,
+     "altura": 400
+    },
+    {
+     "id": "estados_eua/delaware",
+     "nome": "Delaware",
+     "colecao": "estados_eua",
+     "arquivo": "estados_eua/delaware.png",
+     "largura": 640,
+     "altura": 427
+    },
+    {
+     "id": "estados_eua/florida",
+     "nome": "Flórida",
+     "colecao": "estados_eua",
+     "arquivo": "estados_eua/florida.png",
+     "largura": 640,
+     "altura": 427
+    },
+    {
+     "id": "estados_eua/georgia",
+     "nome": "Geórgia",
+     "colecao": "estados_eua",
+     "arquivo": "estados_eua/georgia.png",
+     "largura": 640,
+     "altura": 400
+    },
+    {
+     "id": "estados_eua/havai",
+     "nome": "Havaí",
+     "colecao": "estados_eua",
+     "arquivo": "estados_eua/havai.png",
+     "largura": 640,
+     "altura": 320
+    },
+    {
+     "id": "estados_eua/idaho",
+     "nome": "Idaho",
+     "colecao": "estados_eua",
+     "arquivo": "estados_eua/idaho.png",
+     "largura": 640,
+     "altura": 504
+    },
+    {
+     "id": "estados_eua/illinois",
+     "nome": "Illinois",
+     "colecao": "estados_eua",
+     "arquivo": "estados_eua/illinois.png",
+     "largura": 640,
+     "altura": 384
+    },
+    {
+     "id": "estados_eua/indiana",
+     "nome": "Indiana",
+     "colecao": "estados_eua",
+     "arquivo": "estados_eua/indiana.png",
+     "largura": 640,
+     "altura": 427
+    },
+    {
+     "id": "estados_eua/iowa",
+     "nome": "Iowa",
+     "colecao": "estados_eua",
+     "arquivo": "estados_eua/iowa.png",
+     "largura": 640,
+     "altura": 428
+    },
+    {
+     "id": "estados_eua/kansas",
+     "nome": "Kansas",
+     "colecao": "estados_eua",
+     "arquivo": "estados_eua/kansas.png",
+     "largura": 640,
+     "altura": 384
+    },
+    {
+     "id": "estados_eua/kentucky",
+     "nome": "Kentucky",
+     "colecao": "estados_eua",
+     "arquivo": "estados_eua/kentucky.png",
+     "largura": 640,
+     "altura": 337
+    },
+    {
+     "id": "estados_eua/luisiana",
+     "nome": "Luisiana",
+     "colecao": "estados_eua",
+     "arquivo": "estados_eua/luisiana.png",
+     "largura": 640,
+     "altura": 414
+    },
+    {
+     "id": "estados_eua/maine",
+     "nome": "Maine",
+     "colecao": "estados_eua",
+     "arquivo": "estados_eua/maine.png",
+     "largura": 640,
+     "altura": 504
+    },
+    {
+     "id": "estados_eua/maryland",
+     "nome": "Maryland",
+     "colecao": "estados_eua",
+     "arquivo": "estados_eua/maryland.png",
+     "largura": 640,
+     "altura": 427
+    },
+    {
+     "id": "estados_eua/massachusetts",
+     "nome": "Massachusetts",
+     "colecao": "estados_eua",
+     "arquivo": "estados_eua/massachusetts.png",
+     "largura": 640,
+     "altura": 384
+    },
+    {
+     "id": "estados_eua/michigan",
+     "nome": "Michigan",
+     "colecao": "estados_eua",
+     "arquivo": "estados_eua/michigan.png",
+     "largura": 640,
+     "altura": 427
+    },
+    {
+     "id": "estados_eua/minnesota",
+     "nome": "Minnesota",
+     "colecao": "estados_eua",
+     "arquivo": "estados_eua/minnesota.png",
+     "largura": 640,
+     "altura": 384
+    },
+    {
+     "id": "estados_eua/mississippi",
+     "nome": "Mississippi",
+     "colecao": "estados_eua",
+     "arquivo": "estados_eua/mississippi.png",
+     "largura": 640,
+     "altura": 384
+    },
+    {
+     "id": "estados_eua/missouri",
+     "nome": "Missouri",
+     "colecao": "estados_eua",
+     "arquivo": "estados_eua/missouri.png",
+     "largura": 640,
+     "altura": 373
+    },
+    {
+     "id": "estados_eua/montana",
+     "nome": "Montana",
+     "colecao": "estados_eua",
+     "arquivo": "estados_eua/montana.png",
+     "largura": 640,
+     "altura": 427
+    },
+    {
+     "id": "estados_eua/nebraska",
+     "nome": "Nebraska",
+     "colecao": "estados_eua",
+     "arquivo": "estados_eua/nebraska.png",
+     "largura": 640,
+     "altura": 384
+    },
+    {
+     "id": "estados_eua/nevada",
+     "nome": "Nevada",
+     "colecao": "estados_eua",
+     "arquivo": "estados_eua/nevada.png",
+     "largura": 640,
+     "altura": 427
+    },
+    {
+     "id": "estados_eua/nova-hampshire",
+     "nome": "Nova Hampshire",
+     "colecao": "estados_eua",
+     "arquivo": "estados_eua/nova-hampshire.png",
+     "largura": 640,
+     "altura": 427
+    },
+    {
+     "id": "estados_eua/nova-iorque",
+     "nome": "Nova Iorque",
+     "colecao": "estados_eua",
+     "arquivo": "estados_eua/nova-iorque.png",
+     "largura": 640,
+     "altura": 320
+    },
+    {
+     "id": "estados_eua/nova-jersia",
+     "nome": "Nova Jérsia",
+     "colecao": "estados_eua",
+     "arquivo": "estados_eua/nova-jersia.png",
+     "largura": 640,
+     "altura": 385
+    },
+    {
+     "id": "estados_eua/novo-mexico",
+     "nome": "Novo México",
+     "colecao": "estados_eua",
+     "arquivo": "estados_eua/novo-mexico.png",
+     "largura": 640,
+     "altura": 427
+    },
+    {
+     "id": "estados_eua/ohio",
+     "nome": "Ohio",
+     "colecao": "estados_eua",
+     "arquivo": "estados_eua/ohio.png",
+     "largura": 640,
+     "altura": 394
+    },
+    {
+     "id": "estados_eua/oklahoma",
+     "nome": "Oklahoma",
+     "colecao": "estados_eua",
+     "arquivo": "estados_eua/oklahoma.png",
+     "largura": 640,
+     "altura": 427
+    },
+    {
+     "id": "estados_eua/oregon",
+     "nome": "Oregon",
+     "colecao": "estados_eua",
+     "arquivo": "estados_eua/oregon.png",
+     "largura": 640,
+     "altura": 427
+    },
+    {
+     "id": "estados_eua/pensilvania",
+     "nome": "Pensilvânia",
+     "colecao": "estados_eua",
+     "arquivo": "estados_eua/pensilvania.png",
+     "largura": 640,
+     "altura": 467
+    },
+    {
+     "id": "estados_eua/rhode-island",
+     "nome": "Rhode Island",
+     "colecao": "estados_eua",
+     "arquivo": "estados_eua/rhode-island.png",
+     "largura": 640,
+     "altura": 562
+    },
+    {
+     "id": "estados_eua/tennessee",
+     "nome": "Tennessee",
+     "colecao": "estados_eua",
+     "arquivo": "estados_eua/tennessee.png",
+     "largura": 640,
+     "altura": 384
+    },
+    {
+     "id": "estados_eua/texas",
+     "nome": "Texas",
+     "colecao": "estados_eua",
+     "arquivo": "estados_eua/texas.png",
+     "largura": 640,
+     "altura": 427
+    },
+    {
+     "id": "estados_eua/utah",
+     "nome": "Utah",
+     "colecao": "estados_eua",
+     "arquivo": "estados_eua/utah.png",
+     "largura": 640,
+     "altura": 384
+    },
+    {
+     "id": "estados_eua/vermont",
+     "nome": "Vermont",
+     "colecao": "estados_eua",
+     "arquivo": "estados_eua/vermont.png",
+     "largura": 640,
+     "altura": 384
+    },
+    {
+     "id": "estados_eua/virginia",
+     "nome": "Virgínia",
+     "colecao": "estados_eua",
+     "arquivo": "estados_eua/virginia.png",
+     "largura": 640,
+     "altura": 427
+    },
+    {
+     "id": "estados_eua/virginia-ocidental",
+     "nome": "Virgínia Ocidental",
+     "colecao": "estados_eua",
+     "arquivo": "estados_eua/virginia-ocidental.png",
+     "largura": 640,
+     "altura": 337
+    },
+    {
+     "id": "estados_eua/washington",
+     "nome": "Washington",
+     "colecao": "estados_eua",
+     "arquivo": "estados_eua/washington.png",
+     "largura": 640,
+     "altura": 381
+    },
+    {
+     "id": "estados_eua/wisconsin",
+     "nome": "Wisconsin",
+     "colecao": "estados_eua",
+     "arquivo": "estados_eua/wisconsin.png",
+     "largura": 640,
+     "altura": 427
+    },
+    {
+     "id": "estados_eua/wyoming",
+     "nome": "Wyoming",
+     "colecao": "estados_eua",
+     "arquivo": "estados_eua/wyoming.png",
+     "largura": 640,
+     "altura": 448
+    }
+   ]
+  }
+ ]
+}
